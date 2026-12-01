@@ -1,0 +1,4272 @@
+{
+  "name": "Enterprise Infrastructure Software EOL & CISA KEV Reference Directory",
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-01",
+  "maintainer": "TLProject Lab (https://tlprojectlab.xyz)",
+  "repository": "https://github.com/AzureSkyProject/infra-eol-and-cisa-kev-directory",
+  "liveCheckerUrl": "https://tlprojectlab.xyz/lifecyclebeacon/",
+  "interactiveDirectoryUrl": "https://tlprojectlab.xyz/lifecyclebeacon/directory/",
+  "webConsoleUrl": "https://tlprojectlab.xyz/lifecyclebeacon/app/",
+  "sisterDatasetUrl": "https://github.com/AzureSkyProject/saas-sla-and-ai-policy-directory",
+  "license": "MIT",
+  "complianceFrameworks": [
+    "SOC 2 CC7.1",
+    "ISO/IEC 27001:2022 Annex A 8.8",
+    "CIS Controls v8 Safeguard 2.2"
+  ],
+  "sources": [
+    "Official vendor product lifecycle & end-of-life support policies",
+    "endoflife.date API v1",
+    "CISA Known Exploited Vulnerabilities (KEV) Catalog"
+  ],
+  "count": 36,
+  "totalTrackedCycles": 190,
+  "cisaKevTargetedProductsCount": 17,
+  "cisaKevBaselineCount": 19,
+  "categories": [
+    "Databases",
+    "Operating Systems",
+    "Containers & Cloud",
+    "Virtualization & Edge",
+    "Network & Firewalls",
+    "Languages & Runtimes",
+    "Web & Proxy",
+    "DevOps & IaC",
+    "Messaging & Search",
+    "Security & Crypto"
+  ],
+  "categoryBreakdown": {
+    "Databases": 5,
+    "Operating Systems": 5,
+    "Containers & Cloud": 5,
+    "Virtualization & Edge": 1,
+    "Network & Firewalls": 2,
+    "Languages & Runtimes": 7,
+    "Web & Proxy": 3,
+    "DevOps & IaC": 4,
+    "Messaging & Search": 3,
+    "Security & Crypto": 1
+  },
+  "products": [
+    {
+      "slug": "postgresql",
+      "name": "PostgreSQL",
+      "vendor": "PostgreSQL",
+      "category": "Databases",
+      "cycleStrategy": "postgres",
+      "aliases": [
+        "postgres",
+        "postgresql",
+        "pgsql",
+        "psql",
+        "rds-postgres",
+        "aurora-postgres",
+        "cloudsql-postgres"
+      ],
+      "referenceCycle": "13",
+      "referenceCycleReleaseDate": "2020-09-24",
+      "referenceCycleSupportEndDate": "2025-11-13",
+      "referenceCycleEolDate": "2025-11-13",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2025-11-13 (EOL)",
+      "latestCycle": "17",
+      "latestPatch": "17.2",
+      "latestCycleEolDate": "2029-11-08",
+      "directoryLatestLabel": "17 (17.2)",
+      "recommendedUpgradeTarget": "PostgreSQL 17 (17.2) or 16 (16.6)",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 1,
+      "cisaKevBaselineCves": [
+        "CVE-2019-9193"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://www.postgresql.org/support/versioning/",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=postgresql@13#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=postgresql@17#checker",
+      "trackedCyclesCount": 9,
+      "cycles": [
+        {
+          "cycle": "9.6",
+          "releaseDate": "2016-09-29",
+          "supportEndDate": "2021-11-11",
+          "eolDate": "2021-11-11",
+          "latestPatch": "9.6.24",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2019-9193"
+          ],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=postgresql@9.6#checker"
+        },
+        {
+          "cycle": "10",
+          "releaseDate": "2017-10-05",
+          "supportEndDate": "2022-11-10",
+          "eolDate": "2022-11-10",
+          "latestPatch": "10.23",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2019-9193"
+          ],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=postgresql@10#checker"
+        },
+        {
+          "cycle": "11",
+          "releaseDate": "2018-10-18",
+          "supportEndDate": "2023-11-09",
+          "eolDate": "2023-11-09",
+          "latestPatch": "11.22",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2019-9193"
+          ],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=postgresql@11#checker"
+        },
+        {
+          "cycle": "12",
+          "releaseDate": "2019-10-03",
+          "supportEndDate": "2024-11-21",
+          "eolDate": "2024-11-21",
+          "latestPatch": "12.22",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=postgresql@12#checker"
+        },
+        {
+          "cycle": "13",
+          "releaseDate": "2020-09-24",
+          "supportEndDate": "2025-11-13",
+          "eolDate": "2025-11-13",
+          "latestPatch": "13.18",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=postgresql@13#checker"
+        },
+        {
+          "cycle": "14",
+          "releaseDate": "2021-09-30",
+          "supportEndDate": "2026-11-12",
+          "eolDate": "2026-11-12",
+          "latestPatch": "14.15",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=postgresql@14#checker"
+        },
+        {
+          "cycle": "15",
+          "releaseDate": "2022-10-13",
+          "supportEndDate": "2027-11-11",
+          "eolDate": "2027-11-11",
+          "latestPatch": "15.10",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=postgresql@15#checker"
+        },
+        {
+          "cycle": "16",
+          "releaseDate": "2023-09-14",
+          "supportEndDate": "2028-11-09",
+          "eolDate": "2028-11-09",
+          "latestPatch": "16.6",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=postgresql@16#checker"
+        },
+        {
+          "cycle": "17",
+          "releaseDate": "2024-09-26",
+          "supportEndDate": "2029-11-08",
+          "eolDate": "2029-11-08",
+          "latestPatch": "17.2",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=postgresql@17#checker"
+        }
+      ]
+    },
+    {
+      "slug": "mysql",
+      "name": "MySQL",
+      "vendor": "Oracle",
+      "category": "Databases",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "mysql",
+        "oracle-mysql",
+        "rds-mysql",
+        "aurora-mysql"
+      ],
+      "referenceCycle": "8.0",
+      "referenceCycleReleaseDate": "2018-04-19",
+      "referenceCycleSupportEndDate": "2026-04-30",
+      "referenceCycleEolDate": "2026-04-30",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2026-04-30 (EOL)",
+      "latestCycle": "8.4",
+      "latestPatch": "8.4.3",
+      "latestCycleEolDate": "2032-04-30",
+      "directoryLatestLabel": "8.4 LTS",
+      "recommendedUpgradeTarget": "MySQL 8.4 LTS (8.4.3)",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mysql@8.0#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mysql@8.4#checker",
+      "trackedCyclesCount": 5,
+      "cycles": [
+        {
+          "cycle": "5.6",
+          "releaseDate": "2013-02-05",
+          "supportEndDate": "2021-02-05",
+          "eolDate": "2021-02-05",
+          "latestPatch": "5.6.51",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mysql@5.6#checker"
+        },
+        {
+          "cycle": "5.7",
+          "releaseDate": "2015-10-21",
+          "supportEndDate": "2023-10-21",
+          "eolDate": "2023-10-21",
+          "latestPatch": "5.7.44",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mysql@5.7#checker"
+        },
+        {
+          "cycle": "8.0",
+          "releaseDate": "2018-04-19",
+          "supportEndDate": "2026-04-30",
+          "eolDate": "2026-04-30",
+          "latestPatch": "8.0.40",
+          "lts": true,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mysql@8.0#checker"
+        },
+        {
+          "cycle": "8.4",
+          "releaseDate": "2024-04-30",
+          "supportEndDate": "2029-04-30",
+          "eolDate": "2032-04-30",
+          "latestPatch": "8.4.3",
+          "lts": true,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mysql@8.4#checker"
+        },
+        {
+          "cycle": "9.1",
+          "releaseDate": "2024-10-15",
+          "supportEndDate": "2025-01-21",
+          "eolDate": "2025-01-21",
+          "latestPatch": "9.1.0",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mysql@9.1#checker"
+        }
+      ]
+    },
+    {
+      "slug": "mariadb",
+      "name": "MariaDB",
+      "vendor": "MariaDB",
+      "category": "Databases",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "mariadb",
+        "maria-db",
+        "mariadb-server"
+      ],
+      "referenceCycle": "10.6",
+      "referenceCycleReleaseDate": "2021-07-06",
+      "referenceCycleSupportEndDate": "2026-07-06",
+      "referenceCycleEolDate": "2026-07-06",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2026-07-06 (EOL)",
+      "latestCycle": "11.4",
+      "latestPatch": "11.4.4",
+      "latestCycleEolDate": "2029-05-29",
+      "directoryLatestLabel": "11.4 LTS",
+      "recommendedUpgradeTarget": "MariaDB 11.4 LTS (11.4.4)",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://mariadb.org/about/#maintenance-policy",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mariadb@10.6#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mariadb@11.4#checker",
+      "trackedCyclesCount": 6,
+      "cycles": [
+        {
+          "cycle": "10.3",
+          "releaseDate": "2018-05-25",
+          "supportEndDate": "2023-05-25",
+          "eolDate": "2023-05-25",
+          "latestPatch": "10.3.39",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mariadb@10.3#checker"
+        },
+        {
+          "cycle": "10.4",
+          "releaseDate": "2019-06-18",
+          "supportEndDate": "2024-06-18",
+          "eolDate": "2024-06-18",
+          "latestPatch": "10.4.34",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mariadb@10.4#checker"
+        },
+        {
+          "cycle": "10.5",
+          "releaseDate": "2020-06-24",
+          "supportEndDate": "2025-06-24",
+          "eolDate": "2025-06-24",
+          "latestPatch": "10.5.27",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mariadb@10.5#checker"
+        },
+        {
+          "cycle": "10.6",
+          "releaseDate": "2021-07-06",
+          "supportEndDate": "2026-07-06",
+          "eolDate": "2026-07-06",
+          "latestPatch": "10.6.20",
+          "lts": true,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mariadb@10.6#checker"
+        },
+        {
+          "cycle": "10.11",
+          "releaseDate": "2023-02-16",
+          "supportEndDate": "2028-02-16",
+          "eolDate": "2028-02-16",
+          "latestPatch": "10.11.10",
+          "lts": true,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mariadb@10.11#checker"
+        },
+        {
+          "cycle": "11.4",
+          "releaseDate": "2024-05-29",
+          "supportEndDate": "2029-05-29",
+          "eolDate": "2029-05-29",
+          "latestPatch": "11.4.4",
+          "lts": true,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mariadb@11.4#checker"
+        }
+      ]
+    },
+    {
+      "slug": "mongodb",
+      "name": "MongoDB",
+      "vendor": "MongoDB",
+      "category": "Databases",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "mongodb",
+        "mongo",
+        "mongod",
+        "mongodb-server"
+      ],
+      "referenceCycle": "6.0",
+      "referenceCycleReleaseDate": "2022-07-19",
+      "referenceCycleSupportEndDate": "2025-07-31",
+      "referenceCycleEolDate": "2025-07-31",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2025-07-31 (EOL)",
+      "latestCycle": "8.0",
+      "latestPatch": "8.0.3",
+      "latestCycleEolDate": "2029-10-31",
+      "directoryLatestLabel": "8.0",
+      "recommendedUpgradeTarget": "MongoDB 8.0 (8.0.3) or 7.0 (7.0.15)",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://www.mongodb.com/legal/support-policy/lifecycles",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mongodb@6.0#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mongodb@8.0#checker",
+      "trackedCyclesCount": 6,
+      "cycles": [
+        {
+          "cycle": "4.2",
+          "releaseDate": "2019-08-13",
+          "supportEndDate": "2023-04-30",
+          "eolDate": "2023-04-30",
+          "latestPatch": "4.2.24",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mongodb@4.2#checker"
+        },
+        {
+          "cycle": "4.4",
+          "releaseDate": "2020-07-30",
+          "supportEndDate": "2024-02-29",
+          "eolDate": "2024-02-29",
+          "latestPatch": "4.4.29",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mongodb@4.4#checker"
+        },
+        {
+          "cycle": "5.0",
+          "releaseDate": "2021-07-13",
+          "supportEndDate": "2024-10-31",
+          "eolDate": "2024-10-31",
+          "latestPatch": "5.0.30",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mongodb@5.0#checker"
+        },
+        {
+          "cycle": "6.0",
+          "releaseDate": "2022-07-19",
+          "supportEndDate": "2025-07-31",
+          "eolDate": "2025-07-31",
+          "latestPatch": "6.0.19",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mongodb@6.0#checker"
+        },
+        {
+          "cycle": "7.0",
+          "releaseDate": "2023-08-22",
+          "supportEndDate": "2027-08-31",
+          "eolDate": "2027-08-31",
+          "latestPatch": "7.0.15",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mongodb@7.0#checker"
+        },
+        {
+          "cycle": "8.0",
+          "releaseDate": "2024-10-02",
+          "supportEndDate": "2029-10-31",
+          "eolDate": "2029-10-31",
+          "latestPatch": "8.0.3",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=mongodb@8.0#checker"
+        }
+      ]
+    },
+    {
+      "slug": "redis",
+      "name": "Redis",
+      "vendor": "Redis",
+      "category": "Databases",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "redis",
+        "redis-server",
+        "elasticache-redis"
+      ],
+      "referenceCycle": "6.2",
+      "referenceCycleReleaseDate": "2021-02-22",
+      "referenceCycleSupportEndDate": "2024-08-31",
+      "referenceCycleEolDate": "2024-08-31",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2024-08-31 (EOL)",
+      "latestCycle": "7.4",
+      "latestPatch": "7.4.1",
+      "latestCycleEolDate": "2028-07-31",
+      "directoryLatestLabel": "7.4",
+      "recommendedUpgradeTarget": "Redis 7.4 (7.4.1) or 7.2 (7.2.6)",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 1,
+      "cisaKevBaselineCves": [
+        "CVE-2022-0543"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://redis.io/docs/latest/operate/rs/release-notes/support-policy/",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=redis@6.2#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=redis@7.4#checker",
+      "trackedCyclesCount": 6,
+      "cycles": [
+        {
+          "cycle": "5.0",
+          "releaseDate": "2018-10-17",
+          "supportEndDate": "2022-04-27",
+          "eolDate": "2022-04-27",
+          "latestPatch": "5.0.14",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2022-0543"
+          ],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=redis@5.0#checker"
+        },
+        {
+          "cycle": "6.0",
+          "releaseDate": "2020-04-30",
+          "supportEndDate": "2022-10-31",
+          "eolDate": "2022-10-31",
+          "latestPatch": "6.0.20",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2022-0543"
+          ],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=redis@6.0#checker"
+        },
+        {
+          "cycle": "6.2",
+          "releaseDate": "2021-02-22",
+          "supportEndDate": "2024-08-31",
+          "eolDate": "2024-08-31",
+          "latestPatch": "6.2.16",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=redis@6.2#checker"
+        },
+        {
+          "cycle": "7.0",
+          "releaseDate": "2022-04-27",
+          "supportEndDate": "2025-07-31",
+          "eolDate": "2025-07-31",
+          "latestPatch": "7.0.15",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=redis@7.0#checker"
+        },
+        {
+          "cycle": "7.2",
+          "releaseDate": "2023-08-15",
+          "supportEndDate": "2027-08-31",
+          "eolDate": "2027-08-31",
+          "latestPatch": "7.2.6",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=redis@7.2#checker"
+        },
+        {
+          "cycle": "7.4",
+          "releaseDate": "2024-07-29",
+          "supportEndDate": "2028-07-31",
+          "eolDate": "2028-07-31",
+          "latestPatch": "7.4.1",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=redis@7.4#checker"
+        }
+      ]
+    },
+    {
+      "slug": "ubuntu",
+      "name": "Ubuntu Linux",
+      "vendor": "Canonical",
+      "category": "Operating Systems",
+      "cycleStrategy": "ubuntu",
+      "aliases": [
+        "ubuntu",
+        "ubuntu-linux",
+        "ubuntu-server",
+        "canonical-ubuntu"
+      ],
+      "referenceCycle": "20.04",
+      "referenceCycleReleaseDate": "2020-04-23",
+      "referenceCycleSupportEndDate": "2025-05-31",
+      "referenceCycleEolDate": "2025-05-31",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2025-05-31 (Std EOL)",
+      "latestCycle": "24.04",
+      "latestPatch": "24.04.1 LTS",
+      "latestCycleEolDate": "2029-05-31",
+      "directoryLatestLabel": "24.04 LTS",
+      "recommendedUpgradeTarget": "Ubuntu 24.04 LTS or 22.04 LTS",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": true,
+      "cisaKevBaselineCount": 1,
+      "cisaKevBaselineCves": [
+        "CVE-2024-1086"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://ubuntu.com/about/release-cycle",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=ubuntu@20.04#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=ubuntu@24.04#checker",
+      "trackedCyclesCount": 5,
+      "cycles": [
+        {
+          "cycle": "16.04",
+          "releaseDate": "2016-04-21",
+          "supportEndDate": "2021-04-30",
+          "eolDate": "2021-04-30",
+          "latestPatch": "16.04.7",
+          "lts": true,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=ubuntu@16.04#checker"
+        },
+        {
+          "cycle": "18.04",
+          "releaseDate": "2018-04-26",
+          "supportEndDate": "2023-05-31",
+          "eolDate": "2023-05-31",
+          "latestPatch": "18.04.6",
+          "lts": true,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-1086"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=ubuntu@18.04#checker"
+        },
+        {
+          "cycle": "20.04",
+          "releaseDate": "2020-04-23",
+          "supportEndDate": "2025-05-31",
+          "eolDate": "2025-05-31",
+          "latestPatch": "20.04.6",
+          "lts": true,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-1086"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=ubuntu@20.04#checker"
+        },
+        {
+          "cycle": "22.04",
+          "releaseDate": "2022-04-21",
+          "supportEndDate": "2027-04-01",
+          "eolDate": "2027-04-01",
+          "latestPatch": "22.04.5",
+          "lts": true,
+          "status": "APPROACHING_EOL_180D",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=ubuntu@22.04#checker"
+        },
+        {
+          "cycle": "24.04",
+          "releaseDate": "2024-04-25",
+          "supportEndDate": "2029-05-31",
+          "eolDate": "2029-05-31",
+          "latestPatch": "24.04.1",
+          "lts": true,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=ubuntu@24.04#checker"
+        }
+      ]
+    },
+    {
+      "slug": "debian",
+      "name": "Debian Linux",
+      "vendor": "Debian",
+      "category": "Operating Systems",
+      "cycleStrategy": "debian",
+      "aliases": [
+        "debian",
+        "debian-linux",
+        "debian-gnu-linux"
+      ],
+      "referenceCycle": "11",
+      "referenceCycleReleaseDate": "2021-08-14",
+      "referenceCycleSupportEndDate": "2024-08-14",
+      "referenceCycleEolDate": "2026-08-31",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2026-08-31 (LTS EOL)",
+      "latestCycle": "12",
+      "latestPatch": "12.8",
+      "latestCycleEolDate": "2028-06-30",
+      "directoryLatestLabel": "12 Bookworm",
+      "recommendedUpgradeTarget": "Debian 12 (Bookworm, 12.8)",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": true,
+      "cisaKevBaselineCount": 1,
+      "cisaKevBaselineCves": [
+        "CVE-2024-1086"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://wiki.debian.org/LTS",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=debian@11#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=debian@12#checker",
+      "trackedCyclesCount": 4,
+      "cycles": [
+        {
+          "cycle": "9",
+          "releaseDate": "2017-06-17",
+          "supportEndDate": "2020-07-06",
+          "eolDate": "2022-06-30",
+          "latestPatch": "9.13",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-1086"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=debian@9#checker"
+        },
+        {
+          "cycle": "10",
+          "releaseDate": "2019-07-06",
+          "supportEndDate": "2022-09-10",
+          "eolDate": "2024-06-30",
+          "latestPatch": "10.13",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-1086"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=debian@10#checker"
+        },
+        {
+          "cycle": "11",
+          "releaseDate": "2021-08-14",
+          "supportEndDate": "2024-08-14",
+          "eolDate": "2026-08-31",
+          "latestPatch": "11.11",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-1086"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=debian@11#checker"
+        },
+        {
+          "cycle": "12",
+          "releaseDate": "2023-06-10",
+          "supportEndDate": "2026-06-10",
+          "eolDate": "2028-06-30",
+          "latestPatch": "12.8",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=debian@12#checker"
+        }
+      ]
+    },
+    {
+      "slug": "rhel",
+      "name": "Red Hat Enterprise Linux",
+      "vendor": "Red Hat",
+      "category": "Operating Systems",
+      "cycleStrategy": "major_only",
+      "aliases": [
+        "rhel",
+        "redhat",
+        "red-hat",
+        "red-hat-enterprise-linux",
+        "enterprise-linux"
+      ],
+      "referenceCycle": "7",
+      "referenceCycleReleaseDate": "2014-06-10",
+      "referenceCycleSupportEndDate": "2024-06-30",
+      "referenceCycleEolDate": "2024-06-30",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2024-06-30 (EOL)",
+      "latestCycle": "9",
+      "latestPatch": "9.5",
+      "latestCycleEolDate": "2032-05-31",
+      "directoryLatestLabel": "9 (9.5)",
+      "recommendedUpgradeTarget": "RHEL 9 (9.5)",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": true,
+      "cisaKevBaselineCount": 1,
+      "cisaKevBaselineCves": [
+        "CVE-2024-1086"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://access.redhat.com/support/policy/updates/errata",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rhel@7#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rhel@9#checker",
+      "trackedCyclesCount": 4,
+      "cycles": [
+        {
+          "cycle": "6",
+          "releaseDate": "2010-11-10",
+          "supportEndDate": "2020-11-30",
+          "eolDate": "2020-11-30",
+          "latestPatch": "6.10",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rhel@6#checker"
+        },
+        {
+          "cycle": "7",
+          "releaseDate": "2014-06-10",
+          "supportEndDate": "2024-06-30",
+          "eolDate": "2024-06-30",
+          "latestPatch": "7.9",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-1086"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rhel@7#checker"
+        },
+        {
+          "cycle": "8",
+          "releaseDate": "2019-05-07",
+          "supportEndDate": "2029-05-31",
+          "eolDate": "2029-05-31",
+          "latestPatch": "8.10",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rhel@8#checker"
+        },
+        {
+          "cycle": "9",
+          "releaseDate": "2022-05-17",
+          "supportEndDate": "2032-05-31",
+          "eolDate": "2032-05-31",
+          "latestPatch": "9.5",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [
+            "CVE-2024-1086"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rhel@9#checker"
+        }
+      ]
+    },
+    {
+      "slug": "rocky-linux",
+      "name": "Rocky Linux",
+      "vendor": "RESF",
+      "category": "Operating Systems",
+      "cycleStrategy": "major_only",
+      "aliases": [
+        "rocky-linux",
+        "rocky",
+        "rockylinux"
+      ],
+      "referenceCycle": "8",
+      "referenceCycleReleaseDate": "2021-06-21",
+      "referenceCycleSupportEndDate": "2029-05-31",
+      "referenceCycleEolDate": "2029-05-31",
+      "referenceCycleStatus": "SUPPORTED",
+      "referenceCycleDirectoryNote": "2029-05-31",
+      "latestCycle": "9",
+      "latestPatch": "9.5",
+      "latestCycleEolDate": "2032-05-31",
+      "directoryLatestLabel": "9 (9.5)",
+      "recommendedUpgradeTarget": "Rocky Linux 9 (9.5)",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://wiki.rockylinux.org/rocky/version/",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rocky-linux@8#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rocky-linux@9#checker",
+      "trackedCyclesCount": 2,
+      "cycles": [
+        {
+          "cycle": "8",
+          "releaseDate": "2021-06-21",
+          "supportEndDate": "2029-05-31",
+          "eolDate": "2029-05-31",
+          "latestPatch": "8.10",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rocky-linux@8#checker"
+        },
+        {
+          "cycle": "9",
+          "releaseDate": "2022-07-14",
+          "supportEndDate": "2032-05-31",
+          "eolDate": "2032-05-31",
+          "latestPatch": "9.5",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rocky-linux@9#checker"
+        }
+      ]
+    },
+    {
+      "slug": "windows-server",
+      "name": "Windows Server",
+      "vendor": "Microsoft",
+      "category": "Operating Systems",
+      "cycleStrategy": "windows_server",
+      "aliases": [
+        "windows-server",
+        "win-server",
+        "winserver",
+        "windows server",
+        "win server",
+        "ms-windows-server"
+      ],
+      "referenceCycle": "2016",
+      "referenceCycleReleaseDate": "2016-10-15",
+      "referenceCycleSupportEndDate": "2022-01-11",
+      "referenceCycleEolDate": "2027-01-12",
+      "referenceCycleStatus": "APPROACHING_EOL_90D",
+      "referenceCycleDirectoryNote": "2027-01-12",
+      "latestCycle": "2025",
+      "latestPatch": "2025 LTSC",
+      "latestCycleEolDate": "2034-11-14",
+      "directoryLatestLabel": "2025 LTSC",
+      "recommendedUpgradeTarget": "Windows Server 2022 LTSC or 2025 LTSC",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": true,
+      "cisaKevBaselineCount": 1,
+      "cisaKevBaselineCves": [
+        "CVE-2020-1472"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2022",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=windows-server@2016#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=windows-server@2025#checker",
+      "trackedCyclesCount": 6,
+      "cycles": [
+        {
+          "cycle": "2012",
+          "releaseDate": "2012-10-30",
+          "supportEndDate": "2018-10-09",
+          "eolDate": "2023-10-10",
+          "latestPatch": "2012",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2020-1472"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=windows-server@2012#checker"
+        },
+        {
+          "cycle": "2012-r2",
+          "releaseDate": "2013-11-25",
+          "supportEndDate": "2018-10-09",
+          "eolDate": "2023-10-10",
+          "latestPatch": "2012 R2",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2020-1472"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=windows-server@2012-r2#checker"
+        },
+        {
+          "cycle": "2016",
+          "releaseDate": "2016-10-15",
+          "supportEndDate": "2022-01-11",
+          "eolDate": "2027-01-12",
+          "latestPatch": "2016 LTSC",
+          "lts": false,
+          "status": "APPROACHING_EOL_90D",
+          "cisaKevCves": [
+            "CVE-2020-1472"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=windows-server@2016#checker"
+        },
+        {
+          "cycle": "2019",
+          "releaseDate": "2018-11-13",
+          "supportEndDate": "2024-01-09",
+          "eolDate": "2029-01-09",
+          "latestPatch": "2019 LTSC",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [
+            "CVE-2020-1472"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=windows-server@2019#checker"
+        },
+        {
+          "cycle": "2022",
+          "releaseDate": "2021-08-18",
+          "supportEndDate": "2026-10-13",
+          "eolDate": "2031-10-14",
+          "latestPatch": "2022 LTSC",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=windows-server@2022#checker"
+        },
+        {
+          "cycle": "2025",
+          "releaseDate": "2024-11-01",
+          "supportEndDate": "2029-11-13",
+          "eolDate": "2034-11-14",
+          "latestPatch": "2025 LTSC",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=windows-server@2025#checker"
+        }
+      ]
+    },
+    {
+      "slug": "amazon-eks",
+      "name": "Amazon EKS",
+      "vendor": "AWS",
+      "category": "Containers & Cloud",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "amazon-eks",
+        "aws-eks",
+        "eks"
+      ],
+      "referenceCycle": "1.28",
+      "referenceCycleReleaseDate": "2023-09-26",
+      "referenceCycleSupportEndDate": "2024-11-26",
+      "referenceCycleEolDate": "2025-11-26",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2025-11-26 (EOL)",
+      "latestCycle": "1.31",
+      "latestPatch": "1.31",
+      "latestCycleEolDate": "2027-11-26",
+      "directoryLatestLabel": "1.31",
+      "recommendedUpgradeTarget": "Amazon EKS 1.31",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://docs.aws.amazon.com/eks/latest/userguide/kubernetes-versions.html",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=amazon-eks@1.28#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=amazon-eks@1.31#checker",
+      "trackedCyclesCount": 7,
+      "cycles": [
+        {
+          "cycle": "1.25",
+          "releaseDate": "2023-02-22",
+          "supportEndDate": "2024-05-01",
+          "eolDate": "2024-05-01",
+          "latestPatch": "1.25",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=amazon-eks@1.25#checker"
+        },
+        {
+          "cycle": "1.26",
+          "releaseDate": "2023-04-11",
+          "supportEndDate": "2024-06-11",
+          "eolDate": "2024-06-11",
+          "latestPatch": "1.26",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=amazon-eks@1.26#checker"
+        },
+        {
+          "cycle": "1.27",
+          "releaseDate": "2023-05-24",
+          "supportEndDate": "2024-07-24",
+          "eolDate": "2024-07-24",
+          "latestPatch": "1.27",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=amazon-eks@1.27#checker"
+        },
+        {
+          "cycle": "1.28",
+          "releaseDate": "2023-09-26",
+          "supportEndDate": "2024-11-26",
+          "eolDate": "2025-11-26",
+          "latestPatch": "1.28",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=amazon-eks@1.28#checker"
+        },
+        {
+          "cycle": "1.29",
+          "releaseDate": "2024-01-23",
+          "supportEndDate": "2025-03-23",
+          "eolDate": "2026-03-23",
+          "latestPatch": "1.29",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=amazon-eks@1.29#checker"
+        },
+        {
+          "cycle": "1.30",
+          "releaseDate": "2024-05-23",
+          "supportEndDate": "2025-07-23",
+          "eolDate": "2026-07-23",
+          "latestPatch": "1.30",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=amazon-eks@1.30#checker"
+        },
+        {
+          "cycle": "1.31",
+          "releaseDate": "2024-09-26",
+          "supportEndDate": "2025-11-26",
+          "eolDate": "2027-11-26",
+          "latestPatch": "1.31",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=amazon-eks@1.31#checker"
+        }
+      ]
+    },
+    {
+      "slug": "google-kubernetes-engine",
+      "name": "Google Kubernetes Engine (GKE)",
+      "vendor": "Google Cloud",
+      "category": "Containers & Cloud",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "google-kubernetes-engine",
+        "gke",
+        "gcp-gke"
+      ],
+      "referenceCycle": "1.28",
+      "referenceCycleReleaseDate": "2023-10-10",
+      "referenceCycleSupportEndDate": "2025-01-31",
+      "referenceCycleEolDate": "2025-12-04",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2025-12-04 (EOL)",
+      "latestCycle": "1.31",
+      "latestPatch": "1.31",
+      "latestCycleEolDate": "2027-10-22",
+      "directoryLatestLabel": "1.31",
+      "recommendedUpgradeTarget": "GKE 1.31 Regular/Stable Channel",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://cloud.google.com/kubernetes-engine/docs/release-schedule",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=google-kubernetes-engine@1.28#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=google-kubernetes-engine@1.31#checker",
+      "trackedCyclesCount": 6,
+      "cycles": [
+        {
+          "cycle": "1.26",
+          "releaseDate": "2023-04-14",
+          "supportEndDate": "2024-06-30",
+          "eolDate": "2024-06-30",
+          "latestPatch": "1.26",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=google-kubernetes-engine@1.26#checker"
+        },
+        {
+          "cycle": "1.27",
+          "releaseDate": "2023-06-15",
+          "supportEndDate": "2024-08-31",
+          "eolDate": "2024-08-31",
+          "latestPatch": "1.27",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=google-kubernetes-engine@1.27#checker"
+        },
+        {
+          "cycle": "1.28",
+          "releaseDate": "2023-10-10",
+          "supportEndDate": "2025-01-31",
+          "eolDate": "2025-12-04",
+          "latestPatch": "1.28",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=google-kubernetes-engine@1.28#checker"
+        },
+        {
+          "cycle": "1.29",
+          "releaseDate": "2024-01-25",
+          "supportEndDate": "2025-03-21",
+          "eolDate": "2026-03-21",
+          "latestPatch": "1.29",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=google-kubernetes-engine@1.29#checker"
+        },
+        {
+          "cycle": "1.30",
+          "releaseDate": "2024-06-18",
+          "supportEndDate": "2025-08-18",
+          "eolDate": "2026-08-18",
+          "latestPatch": "1.30",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=google-kubernetes-engine@1.30#checker"
+        },
+        {
+          "cycle": "1.31",
+          "releaseDate": "2024-10-22",
+          "supportEndDate": "2026-12-22",
+          "eolDate": "2027-10-22",
+          "latestPatch": "1.31",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=google-kubernetes-engine@1.31#checker"
+        }
+      ]
+    },
+    {
+      "slug": "azure-kubernetes-service",
+      "name": "Azure Kubernetes Service (AKS)",
+      "vendor": "Microsoft Azure",
+      "category": "Containers & Cloud",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "azure-kubernetes-service",
+        "aks",
+        "azure-aks"
+      ],
+      "referenceCycle": "1.28",
+      "referenceCycleReleaseDate": "2023-11-07",
+      "referenceCycleSupportEndDate": "2024-11-30",
+      "referenceCycleEolDate": "2025-11-30",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2025-11-30 (EOL)",
+      "latestCycle": "1.31",
+      "latestPatch": "1.31",
+      "latestCycleEolDate": "2027-11-30",
+      "directoryLatestLabel": "1.31 LTS",
+      "recommendedUpgradeTarget": "AKS 1.31 LTS",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://learn.microsoft.com/en-us/azure/aks/supported-kubernetes-versions",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=azure-kubernetes-service@1.28#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=azure-kubernetes-service@1.31#checker",
+      "trackedCyclesCount": 6,
+      "cycles": [
+        {
+          "cycle": "1.26",
+          "releaseDate": "2023-04-17",
+          "supportEndDate": "2024-03-31",
+          "eolDate": "2024-03-31",
+          "latestPatch": "1.26",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=azure-kubernetes-service@1.26#checker"
+        },
+        {
+          "cycle": "1.27",
+          "releaseDate": "2023-07-10",
+          "supportEndDate": "2024-07-31",
+          "eolDate": "2025-07-31",
+          "latestPatch": "1.27",
+          "lts": true,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=azure-kubernetes-service@1.27#checker"
+        },
+        {
+          "cycle": "1.28",
+          "releaseDate": "2023-11-07",
+          "supportEndDate": "2024-11-30",
+          "eolDate": "2025-11-30",
+          "latestPatch": "1.28",
+          "lts": true,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=azure-kubernetes-service@1.28#checker"
+        },
+        {
+          "cycle": "1.29",
+          "releaseDate": "2024-03-18",
+          "supportEndDate": "2025-03-31",
+          "eolDate": "2026-03-31",
+          "latestPatch": "1.29",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=azure-kubernetes-service@1.29#checker"
+        },
+        {
+          "cycle": "1.30",
+          "releaseDate": "2024-06-24",
+          "supportEndDate": "2025-07-31",
+          "eolDate": "2026-07-31",
+          "latestPatch": "1.30",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=azure-kubernetes-service@1.30#checker"
+        },
+        {
+          "cycle": "1.31",
+          "releaseDate": "2024-11-01",
+          "supportEndDate": "2026-11-30",
+          "eolDate": "2027-11-30",
+          "latestPatch": "1.31",
+          "lts": true,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=azure-kubernetes-service@1.31#checker"
+        }
+      ]
+    },
+    {
+      "slug": "kubernetes",
+      "name": "Kubernetes",
+      "vendor": "CNCF",
+      "category": "Containers & Cloud",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "kubernetes",
+        "k8s",
+        "kubelet",
+        "kube-apiserver"
+      ],
+      "referenceCycle": "1.29",
+      "referenceCycleReleaseDate": "2023-12-13",
+      "referenceCycleSupportEndDate": "2025-02-28",
+      "referenceCycleEolDate": "2025-02-28",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2025-02-28 (EOL)",
+      "latestCycle": "1.32",
+      "latestPatch": "1.32.0",
+      "latestCycleEolDate": "2027-06-28",
+      "directoryLatestLabel": "1.32",
+      "recommendedUpgradeTarget": "Kubernetes 1.31 / 1.32",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://kubernetes.io/releases/",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kubernetes@1.29#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kubernetes@1.32#checker",
+      "trackedCyclesCount": 7,
+      "cycles": [
+        {
+          "cycle": "1.26",
+          "releaseDate": "2022-12-09",
+          "supportEndDate": "2024-02-24",
+          "eolDate": "2024-02-24",
+          "latestPatch": "1.26.15",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kubernetes@1.26#checker"
+        },
+        {
+          "cycle": "1.27",
+          "releaseDate": "2023-04-11",
+          "supportEndDate": "2024-06-28",
+          "eolDate": "2024-06-28",
+          "latestPatch": "1.27.16",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kubernetes@1.27#checker"
+        },
+        {
+          "cycle": "1.28",
+          "releaseDate": "2023-08-15",
+          "supportEndDate": "2024-10-28",
+          "eolDate": "2024-10-28",
+          "latestPatch": "1.28.15",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kubernetes@1.28#checker"
+        },
+        {
+          "cycle": "1.29",
+          "releaseDate": "2023-12-13",
+          "supportEndDate": "2025-02-28",
+          "eolDate": "2025-02-28",
+          "latestPatch": "1.29.11",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kubernetes@1.29#checker"
+        },
+        {
+          "cycle": "1.30",
+          "releaseDate": "2024-04-17",
+          "supportEndDate": "2025-06-28",
+          "eolDate": "2025-06-28",
+          "latestPatch": "1.30.7",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kubernetes@1.30#checker"
+        },
+        {
+          "cycle": "1.31",
+          "releaseDate": "2024-08-13",
+          "supportEndDate": "2026-10-28",
+          "eolDate": "2026-10-28",
+          "latestPatch": "1.31.3",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kubernetes@1.31#checker"
+        },
+        {
+          "cycle": "1.32",
+          "releaseDate": "2024-12-11",
+          "supportEndDate": "2027-06-28",
+          "eolDate": "2027-06-28",
+          "latestPatch": "1.32.0",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kubernetes@1.32#checker"
+        }
+      ]
+    },
+    {
+      "slug": "esxi",
+      "name": "VMware ESXi",
+      "vendor": "Broadcom / VMware",
+      "category": "Virtualization & Edge",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "esxi",
+        "vmware-esxi",
+        "vsphere-esxi",
+        "vmware esxi",
+        "vsphere"
+      ],
+      "referenceCycle": "7.0",
+      "referenceCycleReleaseDate": "2020-04-02",
+      "referenceCycleSupportEndDate": "2025-10-02",
+      "referenceCycleEolDate": "2025-10-02",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2025-10-02 (EOL)",
+      "latestCycle": "8.0",
+      "latestPatch": "8.0 U3b",
+      "latestCycleEolDate": "2029-10-11",
+      "directoryLatestLabel": "8.0 U3b",
+      "recommendedUpgradeTarget": "VMware ESXi 8.0 Update 3b",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": true,
+      "cisaKevBaselineCount": 2,
+      "cisaKevBaselineCves": [
+        "CVE-2024-37085",
+        "CVE-2021-21974"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://lifecycle.vmware.com/",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=esxi@7.0#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=esxi@8.0#checker",
+      "trackedCyclesCount": 4,
+      "cycles": [
+        {
+          "cycle": "6.5",
+          "releaseDate": "2016-11-15",
+          "supportEndDate": "2022-10-15",
+          "eolDate": "2022-10-15",
+          "latestPatch": "6.5 U3",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2021-21974"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=esxi@6.5#checker"
+        },
+        {
+          "cycle": "6.7",
+          "releaseDate": "2018-04-17",
+          "supportEndDate": "2022-10-15",
+          "eolDate": "2022-10-15",
+          "latestPatch": "6.7 U3",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2021-21974"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=esxi@6.7#checker"
+        },
+        {
+          "cycle": "7.0",
+          "releaseDate": "2020-04-02",
+          "supportEndDate": "2025-10-02",
+          "eolDate": "2025-10-02",
+          "latestPatch": "7.0 U3q",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-37085",
+            "CVE-2021-21974"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=esxi@7.0#checker"
+        },
+        {
+          "cycle": "8.0",
+          "releaseDate": "2022-10-11",
+          "supportEndDate": "2027-10-11",
+          "eolDate": "2029-10-11",
+          "latestPatch": "8.0 U3b",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [
+            "CVE-2024-37085"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=esxi@8.0#checker"
+        }
+      ]
+    },
+    {
+      "slug": "fortios",
+      "name": "Fortinet FortiOS",
+      "vendor": "Fortinet",
+      "category": "Network & Firewalls",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "fortios",
+        "fortigate",
+        "fortinet",
+        "fortinet-fortios"
+      ],
+      "referenceCycle": "7.0",
+      "referenceCycleReleaseDate": "2021-03-30",
+      "referenceCycleSupportEndDate": "2024-03-30",
+      "referenceCycleEolDate": "2025-09-30",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2025-09-30 (EOL)",
+      "latestCycle": "7.6",
+      "latestPatch": "7.6.1",
+      "latestCycleEolDate": "2029-01-25",
+      "directoryLatestLabel": "7.4.6 / 7.6.1",
+      "recommendedUpgradeTarget": "FortiOS 7.4.6 LTS or 7.6.1",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": true,
+      "cisaKevBaselineCount": 3,
+      "cisaKevBaselineCves": [
+        "CVE-2024-21762",
+        "CVE-2023-27997",
+        "CVE-2022-40684"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://support.fortinet.com/Information/ProductLifeCycle.aspx",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=fortios@7.0#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=fortios@7.6#checker",
+      "trackedCyclesCount": 5,
+      "cycles": [
+        {
+          "cycle": "6.4",
+          "releaseDate": "2020-03-31",
+          "supportEndDate": "2023-03-31",
+          "eolDate": "2024-09-30",
+          "latestPatch": "6.4.15",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-21762",
+            "CVE-2023-27997"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=fortios@6.4#checker"
+        },
+        {
+          "cycle": "7.0",
+          "releaseDate": "2021-03-30",
+          "supportEndDate": "2024-03-30",
+          "eolDate": "2025-09-30",
+          "latestPatch": "7.0.16",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-21762",
+            "CVE-2023-27997",
+            "CVE-2022-40684"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=fortios@7.0#checker"
+        },
+        {
+          "cycle": "7.2",
+          "releaseDate": "2022-03-31",
+          "supportEndDate": "2025-03-31",
+          "eolDate": "2026-09-30",
+          "latestPatch": "7.2.10",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-21762",
+            "CVE-2023-27997",
+            "CVE-2022-40684"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=fortios@7.2#checker"
+        },
+        {
+          "cycle": "7.4",
+          "releaseDate": "2023-05-11",
+          "supportEndDate": "2026-11-11",
+          "eolDate": "2028-05-11",
+          "latestPatch": "7.4.6",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [
+            "CVE-2024-21762"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=fortios@7.4#checker"
+        },
+        {
+          "cycle": "7.6",
+          "releaseDate": "2024-07-25",
+          "supportEndDate": "2027-07-25",
+          "eolDate": "2029-01-25",
+          "latestPatch": "7.6.1",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=fortios@7.6#checker"
+        }
+      ]
+    },
+    {
+      "slug": "pan-os",
+      "name": "Palo Alto PAN-OS",
+      "vendor": "Palo Alto Networks",
+      "category": "Network & Firewalls",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "pan-os",
+        "panos",
+        "palo-alto",
+        "paloalto",
+        "palo alto"
+      ],
+      "referenceCycle": "10.2",
+      "referenceCycleReleaseDate": "2022-02-27",
+      "referenceCycleSupportEndDate": "2025-08-27",
+      "referenceCycleEolDate": "2026-02-27",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2026-02-27 (EOL)",
+      "latestCycle": "11.2",
+      "latestPatch": "11.2.4",
+      "latestCycleEolDate": "2028-05-01",
+      "directoryLatestLabel": "11.2.4",
+      "recommendedUpgradeTarget": "PAN-OS 11.1.5 or 11.2.4",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": true,
+      "cisaKevBaselineCount": 2,
+      "cisaKevBaselineCves": [
+        "CVE-2024-3400",
+        "CVE-2024-0012"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://www.paloaltonetworks.com/services/support/end-of-life-announcements/end-of-life-summary",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=pan-os@10.2#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=pan-os@11.2#checker",
+      "trackedCyclesCount": 6,
+      "cycles": [
+        {
+          "cycle": "9.1",
+          "releaseDate": "2019-12-13",
+          "supportEndDate": "2023-12-13",
+          "eolDate": "2024-06-30",
+          "latestPatch": "9.1.19",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=pan-os@9.1#checker"
+        },
+        {
+          "cycle": "10.1",
+          "releaseDate": "2021-05-30",
+          "supportEndDate": "2024-12-01",
+          "eolDate": "2025-08-31",
+          "latestPatch": "10.1.14",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-0012"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=pan-os@10.1#checker"
+        },
+        {
+          "cycle": "10.2",
+          "releaseDate": "2022-02-27",
+          "supportEndDate": "2025-08-27",
+          "eolDate": "2026-02-27",
+          "latestPatch": "10.2.12",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-3400",
+            "CVE-2024-0012"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=pan-os@10.2#checker"
+        },
+        {
+          "cycle": "11.0",
+          "releaseDate": "2022-11-17",
+          "supportEndDate": "2024-11-17",
+          "eolDate": "2024-11-17",
+          "latestPatch": "11.0.6",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-3400",
+            "CVE-2024-0012"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=pan-os@11.0#checker"
+        },
+        {
+          "cycle": "11.1",
+          "releaseDate": "2023-11-03",
+          "supportEndDate": "2026-05-03",
+          "eolDate": "2027-05-03",
+          "latestPatch": "11.1.5",
+          "lts": false,
+          "status": "APPROACHING_EOL_180D",
+          "cisaKevCves": [
+            "CVE-2024-3400",
+            "CVE-2024-0012"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=pan-os@11.1#checker"
+        },
+        {
+          "cycle": "11.2",
+          "releaseDate": "2024-05-01",
+          "supportEndDate": "2027-11-01",
+          "eolDate": "2028-05-01",
+          "latestPatch": "11.2.4",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [
+            "CVE-2024-0012"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=pan-os@11.2#checker"
+        }
+      ]
+    },
+    {
+      "slug": "nodejs",
+      "name": "Node.js",
+      "vendor": "OpenJS Foundation",
+      "category": "Languages & Runtimes",
+      "cycleStrategy": "major_only",
+      "aliases": [
+        "nodejs",
+        "node",
+        "node.js",
+        "node-js"
+      ],
+      "referenceCycle": "20",
+      "referenceCycleReleaseDate": "2023-04-18",
+      "referenceCycleSupportEndDate": "2026-04-30",
+      "referenceCycleEolDate": "2026-04-30",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2026-04-30 (EOL)",
+      "latestCycle": "22",
+      "latestPatch": "22.12.0",
+      "latestCycleEolDate": "2027-04-30",
+      "directoryLatestLabel": "22 LTS",
+      "recommendedUpgradeTarget": "Node.js 22 LTS (22.12.0)",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://github.com/nodejs/release#release-schedule",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=nodejs@20#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=nodejs@22#checker",
+      "trackedCyclesCount": 5,
+      "cycles": [
+        {
+          "cycle": "14",
+          "releaseDate": "2020-04-21",
+          "supportEndDate": "2023-04-30",
+          "eolDate": "2023-04-30",
+          "latestPatch": "14.21.3",
+          "lts": true,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=nodejs@14#checker"
+        },
+        {
+          "cycle": "16",
+          "releaseDate": "2021-04-20",
+          "supportEndDate": "2023-09-11",
+          "eolDate": "2023-09-11",
+          "latestPatch": "16.20.2",
+          "lts": true,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=nodejs@16#checker"
+        },
+        {
+          "cycle": "18",
+          "releaseDate": "2022-04-19",
+          "supportEndDate": "2025-04-30",
+          "eolDate": "2025-04-30",
+          "latestPatch": "18.20.5",
+          "lts": true,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=nodejs@18#checker"
+        },
+        {
+          "cycle": "20",
+          "releaseDate": "2023-04-18",
+          "supportEndDate": "2026-04-30",
+          "eolDate": "2026-04-30",
+          "latestPatch": "20.18.1",
+          "lts": true,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=nodejs@20#checker"
+        },
+        {
+          "cycle": "22",
+          "releaseDate": "2024-04-24",
+          "supportEndDate": "2027-04-30",
+          "eolDate": "2027-04-30",
+          "latestPatch": "22.12.0",
+          "lts": true,
+          "status": "APPROACHING_EOL_180D",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=nodejs@22#checker"
+        }
+      ]
+    },
+    {
+      "slug": "python",
+      "name": "Python",
+      "vendor": "Python Software Foundation",
+      "category": "Languages & Runtimes",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "python",
+        "python3",
+        "cpython"
+      ],
+      "referenceCycle": "3.10",
+      "referenceCycleReleaseDate": "2021-10-04",
+      "referenceCycleSupportEndDate": "2026-10-31",
+      "referenceCycleEolDate": "2026-10-31",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2026-10-31 (EOL)",
+      "latestCycle": "3.13",
+      "latestPatch": "3.13.1",
+      "latestCycleEolDate": "2029-10-31",
+      "directoryLatestLabel": "3.13",
+      "recommendedUpgradeTarget": "Python 3.12 (3.12.8) or 3.13 (3.13.1)",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://devguide.python.org/versions/",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=python@3.10#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=python@3.13#checker",
+      "trackedCyclesCount": 7,
+      "cycles": [
+        {
+          "cycle": "3.7",
+          "releaseDate": "2018-06-27",
+          "supportEndDate": "2023-06-27",
+          "eolDate": "2023-06-27",
+          "latestPatch": "3.7.17",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=python@3.7#checker"
+        },
+        {
+          "cycle": "3.8",
+          "releaseDate": "2019-10-14",
+          "supportEndDate": "2024-10-07",
+          "eolDate": "2024-10-07",
+          "latestPatch": "3.8.20",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=python@3.8#checker"
+        },
+        {
+          "cycle": "3.9",
+          "releaseDate": "2020-10-05",
+          "supportEndDate": "2025-10-31",
+          "eolDate": "2025-10-31",
+          "latestPatch": "3.9.21",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=python@3.9#checker"
+        },
+        {
+          "cycle": "3.10",
+          "releaseDate": "2021-10-04",
+          "supportEndDate": "2026-10-31",
+          "eolDate": "2026-10-31",
+          "latestPatch": "3.10.16",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=python@3.10#checker"
+        },
+        {
+          "cycle": "3.11",
+          "releaseDate": "2022-10-24",
+          "supportEndDate": "2027-10-31",
+          "eolDate": "2027-10-31",
+          "latestPatch": "3.11.11",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=python@3.11#checker"
+        },
+        {
+          "cycle": "3.12",
+          "releaseDate": "2023-10-02",
+          "supportEndDate": "2028-10-31",
+          "eolDate": "2028-10-31",
+          "latestPatch": "3.12.8",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=python@3.12#checker"
+        },
+        {
+          "cycle": "3.13",
+          "releaseDate": "2024-10-07",
+          "supportEndDate": "2029-10-31",
+          "eolDate": "2029-10-31",
+          "latestPatch": "3.13.1",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=python@3.13#checker"
+        }
+      ]
+    },
+    {
+      "slug": "php",
+      "name": "PHP",
+      "vendor": "The PHP Group",
+      "category": "Languages & Runtimes",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "php",
+        "php-fpm",
+        "php-cli"
+      ],
+      "referenceCycle": "8.1",
+      "referenceCycleReleaseDate": "2021-11-25",
+      "referenceCycleSupportEndDate": "2023-11-25",
+      "referenceCycleEolDate": "2025-12-31",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2025-12-31 (EOL)",
+      "latestCycle": "8.4",
+      "latestPatch": "8.4.2",
+      "latestCycleEolDate": "2028-12-31",
+      "directoryLatestLabel": "8.4",
+      "recommendedUpgradeTarget": "PHP 8.3 (8.3.15) or 8.4 (8.4.2)",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": true,
+      "cisaKevBaselineCount": 1,
+      "cisaKevBaselineCves": [
+        "CVE-2024-4577"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://www.php.net/supported-versions.php",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=php@8.1#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=php@8.4#checker",
+      "trackedCyclesCount": 6,
+      "cycles": [
+        {
+          "cycle": "7.4",
+          "releaseDate": "2019-11-28",
+          "supportEndDate": "2021-11-28",
+          "eolDate": "2022-11-28",
+          "latestPatch": "7.4.33",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-4577"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=php@7.4#checker"
+        },
+        {
+          "cycle": "8.0",
+          "releaseDate": "2020-11-26",
+          "supportEndDate": "2022-11-26",
+          "eolDate": "2023-11-26",
+          "latestPatch": "8.0.30",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-4577"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=php@8.0#checker"
+        },
+        {
+          "cycle": "8.1",
+          "releaseDate": "2021-11-25",
+          "supportEndDate": "2023-11-25",
+          "eolDate": "2025-12-31",
+          "latestPatch": "8.1.31",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-4577"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=php@8.1#checker"
+        },
+        {
+          "cycle": "8.2",
+          "releaseDate": "2022-12-08",
+          "supportEndDate": "2024-12-31",
+          "eolDate": "2026-12-31",
+          "latestPatch": "8.2.27",
+          "lts": false,
+          "status": "APPROACHING_EOL_90D",
+          "cisaKevCves": [
+            "CVE-2024-4577"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=php@8.2#checker"
+        },
+        {
+          "cycle": "8.3",
+          "releaseDate": "2023-11-23",
+          "supportEndDate": "2025-12-31",
+          "eolDate": "2027-12-31",
+          "latestPatch": "8.3.15",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [
+            "CVE-2024-4577"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=php@8.3#checker"
+        },
+        {
+          "cycle": "8.4",
+          "releaseDate": "2024-11-21",
+          "supportEndDate": "2026-12-31",
+          "eolDate": "2028-12-31",
+          "latestPatch": "8.4.2",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=php@8.4#checker"
+        }
+      ]
+    },
+    {
+      "slug": "java",
+      "name": "Java / OpenJDK",
+      "vendor": "Oracle / Eclipse Adoptium",
+      "category": "Languages & Runtimes",
+      "cycleStrategy": "java",
+      "aliases": [
+        "java",
+        "openjdk",
+        "jdk",
+        "jre",
+        "temurin",
+        "corretto"
+      ],
+      "referenceCycle": "11",
+      "referenceCycleReleaseDate": "2018-09-25",
+      "referenceCycleSupportEndDate": "2023-09-30",
+      "referenceCycleEolDate": "2026-09-30",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2026-09-30 (EOL)",
+      "latestCycle": "21",
+      "latestPatch": "21.0.5 LTS",
+      "latestCycleEolDate": "2031-09-30",
+      "directoryLatestLabel": "21 LTS",
+      "recommendedUpgradeTarget": "Java 21 LTS (21.0.5)",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://www.oracle.com/java/technologies/java-se-support-roadmap.html",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=java@11#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=java@21#checker",
+      "trackedCyclesCount": 4,
+      "cycles": [
+        {
+          "cycle": "8",
+          "releaseDate": "2014-03-18",
+          "supportEndDate": "2022-03-31",
+          "eolDate": "2026-11-30",
+          "latestPatch": "8u432",
+          "lts": true,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=java@8#checker"
+        },
+        {
+          "cycle": "11",
+          "releaseDate": "2018-09-25",
+          "supportEndDate": "2023-09-30",
+          "eolDate": "2026-09-30",
+          "latestPatch": "11.0.25",
+          "lts": true,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=java@11#checker"
+        },
+        {
+          "cycle": "17",
+          "releaseDate": "2021-09-14",
+          "supportEndDate": "2026-09-30",
+          "eolDate": "2029-09-30",
+          "latestPatch": "17.0.13",
+          "lts": true,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=java@17#checker"
+        },
+        {
+          "cycle": "21",
+          "releaseDate": "2023-09-19",
+          "supportEndDate": "2028-09-30",
+          "eolDate": "2031-09-30",
+          "latestPatch": "21.0.5",
+          "lts": true,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=java@21#checker"
+        }
+      ]
+    },
+    {
+      "slug": "dotnet",
+      "name": ".NET",
+      "vendor": "Microsoft",
+      "category": "Languages & Runtimes",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "dotnet",
+        ".net",
+        "dotnet-core",
+        ".net-core",
+        "aspnetcore"
+      ],
+      "referenceCycle": "8.0",
+      "referenceCycleReleaseDate": "2023-11-14",
+      "referenceCycleSupportEndDate": "2026-11-10",
+      "referenceCycleEolDate": "2026-11-10",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2026-11-10 (EOL)",
+      "latestCycle": "10.0",
+      "latestPatch": "10.0.1 LTS",
+      "latestCycleEolDate": "2028-11-14",
+      "directoryLatestLabel": "10.0 LTS",
+      "recommendedUpgradeTarget": ".NET 10.0 LTS (10.0.1)",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=dotnet@8.0#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=dotnet@10.0#checker",
+      "trackedCyclesCount": 6,
+      "cycles": [
+        {
+          "cycle": "5.0",
+          "releaseDate": "2020-11-10",
+          "supportEndDate": "2022-05-10",
+          "eolDate": "2022-05-10",
+          "latestPatch": "5.0.17",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=dotnet@5.0#checker"
+        },
+        {
+          "cycle": "6.0",
+          "releaseDate": "2021-11-08",
+          "supportEndDate": "2024-11-12",
+          "eolDate": "2024-11-12",
+          "latestPatch": "6.0.36",
+          "lts": true,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=dotnet@6.0#checker"
+        },
+        {
+          "cycle": "7.0",
+          "releaseDate": "2022-11-08",
+          "supportEndDate": "2024-05-14",
+          "eolDate": "2024-05-14",
+          "latestPatch": "7.0.20",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=dotnet@7.0#checker"
+        },
+        {
+          "cycle": "8.0",
+          "releaseDate": "2023-11-14",
+          "supportEndDate": "2026-11-10",
+          "eolDate": "2026-11-10",
+          "latestPatch": "8.0.11",
+          "lts": true,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=dotnet@8.0#checker"
+        },
+        {
+          "cycle": "9.0",
+          "releaseDate": "2024-11-12",
+          "supportEndDate": "2026-05-12",
+          "eolDate": "2026-05-12",
+          "latestPatch": "9.0.0",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=dotnet@9.0#checker"
+        },
+        {
+          "cycle": "10.0",
+          "releaseDate": "2025-11-11",
+          "supportEndDate": "2028-11-14",
+          "eolDate": "2028-11-14",
+          "latestPatch": "10.0.1",
+          "lts": true,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=dotnet@10.0#checker"
+        }
+      ]
+    },
+    {
+      "slug": "go",
+      "name": "Go",
+      "vendor": "Google",
+      "category": "Languages & Runtimes",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "go",
+        "golang"
+      ],
+      "referenceCycle": "1.22",
+      "referenceCycleReleaseDate": "2024-02-06",
+      "referenceCycleSupportEndDate": "2025-02-11",
+      "referenceCycleEolDate": "2025-02-11",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2025-02-11 (EOL)",
+      "latestCycle": "1.23",
+      "latestPatch": "1.23.4",
+      "latestCycleEolDate": "2027-02-15",
+      "directoryLatestLabel": "1.23",
+      "recommendedUpgradeTarget": "Go 1.23 (1.23.4)",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://go.dev/doc/devel/release#policy",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=go@1.22#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=go@1.23#checker",
+      "trackedCyclesCount": 4,
+      "cycles": [
+        {
+          "cycle": "1.20",
+          "releaseDate": "2023-02-01",
+          "supportEndDate": "2024-02-06",
+          "eolDate": "2024-02-06",
+          "latestPatch": "1.20.14",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=go@1.20#checker"
+        },
+        {
+          "cycle": "1.21",
+          "releaseDate": "2023-08-08",
+          "supportEndDate": "2024-08-13",
+          "eolDate": "2024-08-13",
+          "latestPatch": "1.21.13",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=go@1.21#checker"
+        },
+        {
+          "cycle": "1.22",
+          "releaseDate": "2024-02-06",
+          "supportEndDate": "2025-02-11",
+          "eolDate": "2025-02-11",
+          "latestPatch": "1.22.10",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=go@1.22#checker"
+        },
+        {
+          "cycle": "1.23",
+          "releaseDate": "2024-08-13",
+          "supportEndDate": "2027-02-15",
+          "eolDate": "2027-02-15",
+          "latestPatch": "1.23.4",
+          "lts": false,
+          "status": "APPROACHING_EOL_90D",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=go@1.23#checker"
+        }
+      ]
+    },
+    {
+      "slug": "ruby",
+      "name": "Ruby",
+      "vendor": "Ruby Core Team",
+      "category": "Languages & Runtimes",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "ruby",
+        "mri-ruby"
+      ],
+      "referenceCycle": "3.2",
+      "referenceCycleReleaseDate": "2022-12-25",
+      "referenceCycleSupportEndDate": "2026-03-31",
+      "referenceCycleEolDate": "2026-03-31",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2026-03-31 (EOL)",
+      "latestCycle": "3.3",
+      "latestPatch": "3.3.6",
+      "latestCycleEolDate": "2027-03-31",
+      "directoryLatestLabel": "3.3",
+      "recommendedUpgradeTarget": "Ruby 3.3 (3.3.6)",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://www.ruby-lang.org/en/downloads/branches/",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=ruby@3.2#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=ruby@3.3#checker",
+      "trackedCyclesCount": 5,
+      "cycles": [
+        {
+          "cycle": "2.7",
+          "releaseDate": "2019-12-25",
+          "supportEndDate": "2023-03-31",
+          "eolDate": "2023-03-31",
+          "latestPatch": "2.7.8",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=ruby@2.7#checker"
+        },
+        {
+          "cycle": "3.0",
+          "releaseDate": "2020-12-25",
+          "supportEndDate": "2024-04-23",
+          "eolDate": "2024-04-23",
+          "latestPatch": "3.0.7",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=ruby@3.0#checker"
+        },
+        {
+          "cycle": "3.1",
+          "releaseDate": "2021-12-25",
+          "supportEndDate": "2025-03-31",
+          "eolDate": "2025-03-31",
+          "latestPatch": "3.1.6",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=ruby@3.1#checker"
+        },
+        {
+          "cycle": "3.2",
+          "releaseDate": "2022-12-25",
+          "supportEndDate": "2026-03-31",
+          "eolDate": "2026-03-31",
+          "latestPatch": "3.2.6",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=ruby@3.2#checker"
+        },
+        {
+          "cycle": "3.3",
+          "releaseDate": "2023-12-25",
+          "supportEndDate": "2027-03-31",
+          "eolDate": "2027-03-31",
+          "latestPatch": "3.3.6",
+          "lts": false,
+          "status": "APPROACHING_EOL_180D",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=ruby@3.3#checker"
+        }
+      ]
+    },
+    {
+      "slug": "nginx",
+      "name": "NGINX Open Source",
+      "vendor": "F5 / NGINX",
+      "category": "Web & Proxy",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "nginx",
+        "nginx-oss"
+      ],
+      "referenceCycle": "1.24",
+      "referenceCycleReleaseDate": "2023-04-11",
+      "referenceCycleSupportEndDate": "2024-04-23",
+      "referenceCycleEolDate": "2024-04-23",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2024-04-23 (EOL)",
+      "latestCycle": "1.26",
+      "latestPatch": "1.26.2",
+      "latestCycleEolDate": "2027-04-30",
+      "directoryLatestLabel": "1.26 Stable",
+      "recommendedUpgradeTarget": "NGINX 1.26 Stable (1.26.2)",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://nginx.org/en/download.html",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=nginx@1.24#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=nginx@1.26#checker",
+      "trackedCyclesCount": 4,
+      "cycles": [
+        {
+          "cycle": "1.20",
+          "releaseDate": "2021-04-20",
+          "supportEndDate": "2022-05-24",
+          "eolDate": "2022-05-24",
+          "latestPatch": "1.20.2",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=nginx@1.20#checker"
+        },
+        {
+          "cycle": "1.22",
+          "releaseDate": "2022-05-24",
+          "supportEndDate": "2023-04-11",
+          "eolDate": "2023-04-11",
+          "latestPatch": "1.22.1",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=nginx@1.22#checker"
+        },
+        {
+          "cycle": "1.24",
+          "releaseDate": "2023-04-11",
+          "supportEndDate": "2024-04-23",
+          "eolDate": "2024-04-23",
+          "latestPatch": "1.24.0",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=nginx@1.24#checker"
+        },
+        {
+          "cycle": "1.26",
+          "releaseDate": "2024-04-23",
+          "supportEndDate": "2027-04-30",
+          "eolDate": "2027-04-30",
+          "latestPatch": "1.26.2",
+          "lts": false,
+          "status": "APPROACHING_EOL_180D",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=nginx@1.26#checker"
+        }
+      ]
+    },
+    {
+      "slug": "apache",
+      "name": "Apache HTTP Server",
+      "vendor": "Apache Software Foundation",
+      "category": "Web & Proxy",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "apache",
+        "httpd",
+        "apache2",
+        "apache-httpd",
+        "apache-http-server"
+      ],
+      "referenceCycle": "2.2",
+      "referenceCycleReleaseDate": "2005-12-01",
+      "referenceCycleSupportEndDate": "2017-07-11",
+      "referenceCycleEolDate": "2017-07-11",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2017-07-11 (EOL)",
+      "latestCycle": "2.4",
+      "latestPatch": "2.4.62",
+      "latestCycleEolDate": "2029-12-31",
+      "directoryLatestLabel": "2.4.62",
+      "recommendedUpgradeTarget": "Apache HTTP Server 2.4.62+",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": true,
+      "cisaKevBaselineCount": 1,
+      "cisaKevBaselineCves": [
+        "CVE-2021-41773"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://httpd.apache.org/",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=apache@2.2#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=apache@2.4#checker",
+      "trackedCyclesCount": 2,
+      "cycles": [
+        {
+          "cycle": "2.2",
+          "releaseDate": "2005-12-01",
+          "supportEndDate": "2017-07-11",
+          "eolDate": "2017-07-11",
+          "latestPatch": "2.2.34",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2021-41773"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=apache@2.2#checker"
+        },
+        {
+          "cycle": "2.4",
+          "releaseDate": "2012-02-21",
+          "supportEndDate": "2029-12-31",
+          "eolDate": "2029-12-31",
+          "latestPatch": "2.4.62",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [
+            "CVE-2021-41773"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=apache@2.4#checker"
+        }
+      ]
+    },
+    {
+      "slug": "docker-engine",
+      "name": "Docker Engine",
+      "vendor": "Docker / Moby",
+      "category": "Containers & Cloud",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "docker-engine",
+        "docker",
+        "dockerd",
+        "moby"
+      ],
+      "referenceCycle": "24.0",
+      "referenceCycleReleaseDate": "2023-05-16",
+      "referenceCycleSupportEndDate": "2024-04-30",
+      "referenceCycleEolDate": "2024-04-30",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2024-04-30 (EOL)",
+      "latestCycle": "27.4",
+      "latestPatch": "27.4.0",
+      "latestCycleEolDate": "2027-06-30",
+      "directoryLatestLabel": "27.4",
+      "recommendedUpgradeTarget": "Docker Engine 27.4 (27.4.0)",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 1,
+      "cisaKevBaselineCves": [
+        "CVE-2024-21626"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://docs.docker.com/engine/release-notes/",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=docker-engine@24.0#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=docker-engine@27.4#checker",
+      "trackedCyclesCount": 5,
+      "cycles": [
+        {
+          "cycle": "20.10",
+          "releaseDate": "2020-12-08",
+          "supportEndDate": "2023-12-10",
+          "eolDate": "2023-12-10",
+          "latestPatch": "20.10.24",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-21626"
+          ],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=docker-engine@20.10#checker"
+        },
+        {
+          "cycle": "23.0",
+          "releaseDate": "2023-02-02",
+          "supportEndDate": "2023-07-31",
+          "eolDate": "2023-07-31",
+          "latestPatch": "23.0.6",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-21626"
+          ],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=docker-engine@23.0#checker"
+        },
+        {
+          "cycle": "24.0",
+          "releaseDate": "2023-05-16",
+          "supportEndDate": "2024-04-30",
+          "eolDate": "2024-04-30",
+          "latestPatch": "24.0.9",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-21626"
+          ],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=docker-engine@24.0#checker"
+        },
+        {
+          "cycle": "26.1",
+          "releaseDate": "2024-04-22",
+          "supportEndDate": "2025-02-28",
+          "eolDate": "2025-02-28",
+          "latestPatch": "26.1.4",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=docker-engine@26.1#checker"
+        },
+        {
+          "cycle": "27.4",
+          "releaseDate": "2024-12-09",
+          "supportEndDate": "2027-06-30",
+          "eolDate": "2027-06-30",
+          "latestPatch": "27.4.0",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=docker-engine@27.4#checker"
+        }
+      ]
+    },
+    {
+      "slug": "terraform",
+      "name": "HashiCorp Terraform",
+      "vendor": "HashiCorp",
+      "category": "DevOps & IaC",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "terraform",
+        "hashicorp-terraform",
+        "tf"
+      ],
+      "referenceCycle": "1.8",
+      "referenceCycleReleaseDate": "2024-04-10",
+      "referenceCycleSupportEndDate": "2026-04-30",
+      "referenceCycleEolDate": "2026-04-30",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2026-04-30 (EOL)",
+      "latestCycle": "1.10",
+      "latestPatch": "1.10.2",
+      "latestCycleEolDate": "2027-11-30",
+      "directoryLatestLabel": "1.10",
+      "recommendedUpgradeTarget": "Terraform 1.9 / 1.10 (1.10.2)",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://support.hashicorp.com/hc/en-us/articles/360021185113-Product-versions-and-end-of-life-EOL-policy",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=terraform@1.8#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=terraform@1.10#checker",
+      "trackedCyclesCount": 6,
+      "cycles": [
+        {
+          "cycle": "1.3",
+          "releaseDate": "2022-09-21",
+          "supportEndDate": "2024-09-30",
+          "eolDate": "2024-09-30",
+          "latestPatch": "1.3.10",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=terraform@1.3#checker"
+        },
+        {
+          "cycle": "1.4",
+          "releaseDate": "2023-03-08",
+          "supportEndDate": "2025-03-31",
+          "eolDate": "2025-03-31",
+          "latestPatch": "1.4.7",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=terraform@1.4#checker"
+        },
+        {
+          "cycle": "1.5",
+          "releaseDate": "2023-06-12",
+          "supportEndDate": "2025-06-30",
+          "eolDate": "2025-06-30",
+          "latestPatch": "1.5.7",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=terraform@1.5#checker"
+        },
+        {
+          "cycle": "1.8",
+          "releaseDate": "2024-04-10",
+          "supportEndDate": "2026-04-30",
+          "eolDate": "2026-04-30",
+          "latestPatch": "1.8.5",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=terraform@1.8#checker"
+        },
+        {
+          "cycle": "1.9",
+          "releaseDate": "2024-06-26",
+          "supportEndDate": "2026-12-31",
+          "eolDate": "2026-12-31",
+          "latestPatch": "1.9.8",
+          "lts": false,
+          "status": "APPROACHING_EOL_90D",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=terraform@1.9#checker"
+        },
+        {
+          "cycle": "1.10",
+          "releaseDate": "2024-11-27",
+          "supportEndDate": "2027-11-30",
+          "eolDate": "2027-11-30",
+          "latestPatch": "1.10.2",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=terraform@1.10#checker"
+        }
+      ]
+    },
+    {
+      "slug": "rabbitmq",
+      "name": "RabbitMQ",
+      "vendor": "Broadcom / RabbitMQ",
+      "category": "Messaging & Search",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "rabbitmq",
+        "rabbit-mq"
+      ],
+      "referenceCycle": "3.12",
+      "referenceCycleReleaseDate": "2023-06-01",
+      "referenceCycleSupportEndDate": "2024-12-31",
+      "referenceCycleEolDate": "2024-12-31",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2024-12-31 (EOL)",
+      "latestCycle": "4.0",
+      "latestPatch": "4.0.4",
+      "latestCycleEolDate": "2027-12-31",
+      "directoryLatestLabel": "4.0",
+      "recommendedUpgradeTarget": "RabbitMQ 4.0 (4.0.4) or 3.13 (3.13.7)",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://www.rabbitmq.com/release-information",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rabbitmq@3.12#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rabbitmq@4.0#checker",
+      "trackedCyclesCount": 5,
+      "cycles": [
+        {
+          "cycle": "3.9",
+          "releaseDate": "2021-07-23",
+          "supportEndDate": "2023-01-31",
+          "eolDate": "2023-01-31",
+          "latestPatch": "3.9.29",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rabbitmq@3.9#checker"
+        },
+        {
+          "cycle": "3.11",
+          "releaseDate": "2022-09-27",
+          "supportEndDate": "2023-12-31",
+          "eolDate": "2023-12-31",
+          "latestPatch": "3.11.28",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rabbitmq@3.11#checker"
+        },
+        {
+          "cycle": "3.12",
+          "releaseDate": "2023-06-01",
+          "supportEndDate": "2024-12-31",
+          "eolDate": "2024-12-31",
+          "latestPatch": "3.12.14",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rabbitmq@3.12#checker"
+        },
+        {
+          "cycle": "3.13",
+          "releaseDate": "2024-02-21",
+          "supportEndDate": "2026-12-31",
+          "eolDate": "2026-12-31",
+          "latestPatch": "3.13.7",
+          "lts": false,
+          "status": "APPROACHING_EOL_90D",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rabbitmq@3.13#checker"
+        },
+        {
+          "cycle": "4.0",
+          "releaseDate": "2024-09-18",
+          "supportEndDate": "2027-12-31",
+          "eolDate": "2027-12-31",
+          "latestPatch": "4.0.4",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=rabbitmq@4.0#checker"
+        }
+      ]
+    },
+    {
+      "slug": "kafka",
+      "name": "Apache Kafka",
+      "vendor": "Apache Software Foundation",
+      "category": "Messaging & Search",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "kafka",
+        "apache-kafka",
+        "msk"
+      ],
+      "referenceCycle": "3.7",
+      "referenceCycleReleaseDate": "2024-02-27",
+      "referenceCycleSupportEndDate": "2025-03-31",
+      "referenceCycleEolDate": "2025-03-31",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2025-03-31 (EOL)",
+      "latestCycle": "3.9",
+      "latestPatch": "3.9.0",
+      "latestCycleEolDate": "2027-11-05",
+      "directoryLatestLabel": "3.9",
+      "recommendedUpgradeTarget": "Apache Kafka 3.8 / 3.9",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 1,
+      "cisaKevBaselineCves": [
+        "CVE-2023-25194"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://kafka.apache.org/downloads",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kafka@3.7#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kafka@3.9#checker",
+      "trackedCyclesCount": 6,
+      "cycles": [
+        {
+          "cycle": "2.8",
+          "releaseDate": "2021-04-19",
+          "supportEndDate": "2022-09-21",
+          "eolDate": "2022-09-21",
+          "latestPatch": "2.8.2",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2023-25194"
+          ],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kafka@2.8#checker"
+        },
+        {
+          "cycle": "3.4",
+          "releaseDate": "2023-02-07",
+          "supportEndDate": "2024-02-07",
+          "eolDate": "2024-02-07",
+          "latestPatch": "3.4.1",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2023-25194"
+          ],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kafka@3.4#checker"
+        },
+        {
+          "cycle": "3.6",
+          "releaseDate": "2023-10-10",
+          "supportEndDate": "2024-11-05",
+          "eolDate": "2024-11-05",
+          "latestPatch": "3.6.2",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kafka@3.6#checker"
+        },
+        {
+          "cycle": "3.7",
+          "releaseDate": "2024-02-27",
+          "supportEndDate": "2025-03-31",
+          "eolDate": "2025-03-31",
+          "latestPatch": "3.7.1",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kafka@3.7#checker"
+        },
+        {
+          "cycle": "3.8",
+          "releaseDate": "2024-07-29",
+          "supportEndDate": "2026-07-31",
+          "eolDate": "2026-07-31",
+          "latestPatch": "3.8.1",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kafka@3.8#checker"
+        },
+        {
+          "cycle": "3.9",
+          "releaseDate": "2024-11-05",
+          "supportEndDate": "2027-11-05",
+          "eolDate": "2027-11-05",
+          "latestPatch": "3.9.0",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=kafka@3.9#checker"
+        }
+      ]
+    },
+    {
+      "slug": "elasticsearch",
+      "name": "Elasticsearch",
+      "vendor": "Elastic",
+      "category": "Messaging & Search",
+      "cycleStrategy": "major_only",
+      "aliases": [
+        "elasticsearch",
+        "elastic",
+        "elastic-search"
+      ],
+      "referenceCycle": "7",
+      "referenceCycleReleaseDate": "2019-04-10",
+      "referenceCycleSupportEndDate": "2026-01-31",
+      "referenceCycleEolDate": "2026-01-31",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2026-01-31 (EOL)",
+      "latestCycle": "8",
+      "latestPatch": "8.16.1",
+      "latestCycleEolDate": "2028-06-30",
+      "directoryLatestLabel": "8.16",
+      "recommendedUpgradeTarget": "Elasticsearch 8.16+",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://www.elastic.co/support/eol",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=elasticsearch@7#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=elasticsearch@8#checker",
+      "trackedCyclesCount": 3,
+      "cycles": [
+        {
+          "cycle": "6",
+          "releaseDate": "2017-11-14",
+          "supportEndDate": "2022-02-10",
+          "eolDate": "2022-02-10",
+          "latestPatch": "6.8.23",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=elasticsearch@6#checker"
+        },
+        {
+          "cycle": "7",
+          "releaseDate": "2019-04-10",
+          "supportEndDate": "2026-01-31",
+          "eolDate": "2026-01-31",
+          "latestPatch": "7.17.26",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=elasticsearch@7#checker"
+        },
+        {
+          "cycle": "8",
+          "releaseDate": "2022-02-10",
+          "supportEndDate": "2028-06-30",
+          "eolDate": "2028-06-30",
+          "latestPatch": "8.16.1",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=elasticsearch@8#checker"
+        }
+      ]
+    },
+    {
+      "slug": "openssl",
+      "name": "OpenSSL",
+      "vendor": "OpenSSL Project",
+      "category": "Security & Crypto",
+      "cycleStrategy": "openssl",
+      "aliases": [
+        "openssl",
+        "libssl"
+      ],
+      "referenceCycle": "1.1.1",
+      "referenceCycleReleaseDate": "2018-09-11",
+      "referenceCycleSupportEndDate": "2023-09-11",
+      "referenceCycleEolDate": "2023-09-11",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2023-09-11 (EOL)",
+      "latestCycle": "3.4",
+      "latestPatch": "3.4.0",
+      "latestCycleEolDate": "2027-10-22",
+      "directoryLatestLabel": "3.0 LTS / 3.4",
+      "recommendedUpgradeTarget": "OpenSSL 3.0 LTS (3.0.15) or 3.4 (3.4.0)",
+      "cisaKevTargeted": false,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 0,
+      "cisaKevBaselineCves": [],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://openssl-library.org/policies/releasestrat/",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=openssl@1.1.1#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=openssl@3.4#checker",
+      "trackedCyclesCount": 7,
+      "cycles": [
+        {
+          "cycle": "1.0.2",
+          "releaseDate": "2015-01-22",
+          "supportEndDate": "2019-12-31",
+          "eolDate": "2019-12-31",
+          "latestPatch": "1.0.2u",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=openssl@1.0.2#checker"
+        },
+        {
+          "cycle": "1.1.1",
+          "releaseDate": "2018-09-11",
+          "supportEndDate": "2023-09-11",
+          "eolDate": "2023-09-11",
+          "latestPatch": "1.1.1w",
+          "lts": true,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=openssl@1.1.1#checker"
+        },
+        {
+          "cycle": "3.0",
+          "releaseDate": "2021-09-07",
+          "supportEndDate": "2026-09-07",
+          "eolDate": "2027-09-07",
+          "latestPatch": "3.0.15",
+          "lts": true,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=openssl@3.0#checker"
+        },
+        {
+          "cycle": "3.1",
+          "releaseDate": "2023-03-14",
+          "supportEndDate": "2025-03-14",
+          "eolDate": "2025-03-14",
+          "latestPatch": "3.1.7",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=openssl@3.1#checker"
+        },
+        {
+          "cycle": "3.2",
+          "releaseDate": "2023-11-23",
+          "supportEndDate": "2025-11-23",
+          "eolDate": "2025-11-23",
+          "latestPatch": "3.2.3",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=openssl@3.2#checker"
+        },
+        {
+          "cycle": "3.3",
+          "releaseDate": "2024-04-09",
+          "supportEndDate": "2026-04-09",
+          "eolDate": "2026-04-09",
+          "latestPatch": "3.3.2",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=openssl@3.3#checker"
+        },
+        {
+          "cycle": "3.4",
+          "releaseDate": "2024-10-22",
+          "supportEndDate": "2027-10-22",
+          "eolDate": "2027-10-22",
+          "latestPatch": "3.4.0",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=openssl@3.4#checker"
+        }
+      ]
+    },
+    {
+      "slug": "gitlab",
+      "name": "GitLab Self-Managed",
+      "vendor": "GitLab",
+      "category": "DevOps & IaC",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "gitlab",
+        "gitlab-ce",
+        "gitlab-ee"
+      ],
+      "referenceCycle": "16.11",
+      "referenceCycleReleaseDate": "2024-04-18",
+      "referenceCycleSupportEndDate": "2024-07-18",
+      "referenceCycleEolDate": "2024-07-18",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2024-07-18 (EOL)",
+      "latestCycle": "17.6",
+      "latestPatch": "17.6.2",
+      "latestCycleEolDate": "2027-05-21",
+      "directoryLatestLabel": "17.6",
+      "recommendedUpgradeTarget": "GitLab 17.6 (17.6.2)",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 1,
+      "cisaKevBaselineCves": [
+        "CVE-2023-7028"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://docs.gitlab.com/ee/policy/maintenance.html",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=gitlab@16.11#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=gitlab@17.6#checker",
+      "trackedCyclesCount": 6,
+      "cycles": [
+        {
+          "cycle": "15.11",
+          "releaseDate": "2023-04-22",
+          "supportEndDate": "2023-07-22",
+          "eolDate": "2023-07-22",
+          "latestPatch": "15.11.13",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=gitlab@15.11#checker"
+        },
+        {
+          "cycle": "16.0",
+          "releaseDate": "2023-05-22",
+          "supportEndDate": "2023-08-22",
+          "eolDate": "2023-08-22",
+          "latestPatch": "16.0.8",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2023-7028"
+          ],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=gitlab@16.0#checker"
+        },
+        {
+          "cycle": "16.11",
+          "releaseDate": "2024-04-18",
+          "supportEndDate": "2024-07-18",
+          "eolDate": "2024-07-18",
+          "latestPatch": "16.11.10",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2023-7028"
+          ],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=gitlab@16.11#checker"
+        },
+        {
+          "cycle": "17.4",
+          "releaseDate": "2024-09-19",
+          "supportEndDate": "2025-01-19",
+          "eolDate": "2025-01-19",
+          "latestPatch": "17.4.6",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=gitlab@17.4#checker"
+        },
+        {
+          "cycle": "17.5",
+          "releaseDate": "2024-10-17",
+          "supportEndDate": "2026-10-17",
+          "eolDate": "2026-10-17",
+          "latestPatch": "17.5.4",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=gitlab@17.5#checker"
+        },
+        {
+          "cycle": "17.6",
+          "releaseDate": "2024-11-21",
+          "supportEndDate": "2027-05-21",
+          "eolDate": "2027-05-21",
+          "latestPatch": "17.6.2",
+          "lts": false,
+          "status": "APPROACHING_EOL_180D",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=gitlab@17.6#checker"
+        }
+      ]
+    },
+    {
+      "slug": "jenkins",
+      "name": "Jenkins LTS",
+      "vendor": "CloudBees / Jenkins",
+      "category": "DevOps & IaC",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "jenkins",
+        "jenkins-lts",
+        "jenkins-ci"
+      ],
+      "referenceCycle": "2.426",
+      "referenceCycleReleaseDate": "2023-11-15",
+      "referenceCycleSupportEndDate": "2024-11-13",
+      "referenceCycleEolDate": "2024-11-13",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2024-11-13 (EOL)",
+      "latestCycle": "2.479",
+      "latestPatch": "2.479.2 LTS",
+      "latestCycleEolDate": "2027-10-30",
+      "directoryLatestLabel": "2.479.2 LTS",
+      "recommendedUpgradeTarget": "Jenkins 2.479.2 LTS",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": true,
+      "cisaKevBaselineCount": 1,
+      "cisaKevBaselineCves": [
+        "CVE-2024-23897"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://www.jenkins.io/download/lts/",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=jenkins@2.426#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=jenkins@2.479#checker",
+      "trackedCyclesCount": 5,
+      "cycles": [
+        {
+          "cycle": "2.387",
+          "releaseDate": "2023-03-08",
+          "supportEndDate": "2024-03-06",
+          "eolDate": "2024-03-06",
+          "latestPatch": "2.387.3",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-23897"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=jenkins@2.387#checker"
+        },
+        {
+          "cycle": "2.426",
+          "releaseDate": "2023-11-15",
+          "supportEndDate": "2024-11-13",
+          "eolDate": "2024-11-13",
+          "latestPatch": "2.426.3",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2024-23897"
+          ],
+          "knownRansomwareKev": true,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=jenkins@2.426#checker"
+        },
+        {
+          "cycle": "2.440",
+          "releaseDate": "2024-02-21",
+          "supportEndDate": "2025-02-19",
+          "eolDate": "2025-02-19",
+          "latestPatch": "2.440.3",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=jenkins@2.440#checker"
+        },
+        {
+          "cycle": "2.462",
+          "releaseDate": "2024-07-24",
+          "supportEndDate": "2026-07-24",
+          "eolDate": "2026-07-24",
+          "latestPatch": "2.462.3",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=jenkins@2.462#checker"
+        },
+        {
+          "cycle": "2.479",
+          "releaseDate": "2024-10-30",
+          "supportEndDate": "2027-10-30",
+          "eolDate": "2027-10-30",
+          "latestPatch": "2.479.2",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=jenkins@2.479#checker"
+        }
+      ]
+    },
+    {
+      "slug": "grafana",
+      "name": "Grafana",
+      "vendor": "Grafana Labs",
+      "category": "DevOps & IaC",
+      "cycleStrategy": "major_minor",
+      "aliases": [
+        "grafana",
+        "grafana-oss",
+        "grafana-enterprise"
+      ],
+      "referenceCycle": "10.4",
+      "referenceCycleReleaseDate": "2024-03-20",
+      "referenceCycleSupportEndDate": "2025-06-30",
+      "referenceCycleEolDate": "2025-06-30",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2025-06-30 (EOL)",
+      "latestCycle": "11.4",
+      "latestPatch": "11.4.0",
+      "latestCycleEolDate": "2027-06-03",
+      "directoryLatestLabel": "11.4",
+      "recommendedUpgradeTarget": "Grafana 11.4 (11.4.0)",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 1,
+      "cisaKevBaselineCves": [
+        "CVE-2021-43798"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://grafana.com/docs/grafana/latest/upgrade-guide/",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=grafana@10.4#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=grafana@11.4#checker",
+      "trackedCyclesCount": 5,
+      "cycles": [
+        {
+          "cycle": "8.5",
+          "releaseDate": "2022-04-26",
+          "supportEndDate": "2023-06-13",
+          "eolDate": "2023-06-13",
+          "latestPatch": "8.5.27",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2021-43798"
+          ],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=grafana@8.5#checker"
+        },
+        {
+          "cycle": "9.5",
+          "releaseDate": "2023-04-25",
+          "supportEndDate": "2024-06-30",
+          "eolDate": "2024-06-30",
+          "latestPatch": "9.5.20",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=grafana@9.5#checker"
+        },
+        {
+          "cycle": "10.4",
+          "releaseDate": "2024-03-20",
+          "supportEndDate": "2025-06-30",
+          "eolDate": "2025-06-30",
+          "latestPatch": "10.4.12",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=grafana@10.4#checker"
+        },
+        {
+          "cycle": "11.3",
+          "releaseDate": "2024-10-22",
+          "supportEndDate": "2026-10-22",
+          "eolDate": "2026-10-22",
+          "latestPatch": "11.3.2",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=grafana@11.3#checker"
+        },
+        {
+          "cycle": "11.4",
+          "releaseDate": "2024-12-03",
+          "supportEndDate": "2027-06-03",
+          "eolDate": "2027-06-03",
+          "latestPatch": "11.4.0",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=grafana@11.4#checker"
+        }
+      ]
+    },
+    {
+      "slug": "tomcat",
+      "name": "Apache Tomcat",
+      "vendor": "Apache Software Foundation",
+      "category": "Web & Proxy",
+      "cycleStrategy": "tomcat",
+      "aliases": [
+        "tomcat",
+        "apache-tomcat"
+      ],
+      "referenceCycle": "8.5",
+      "referenceCycleReleaseDate": "2016-06-14",
+      "referenceCycleSupportEndDate": "2024-03-31",
+      "referenceCycleEolDate": "2024-03-31",
+      "referenceCycleStatus": "EOL",
+      "referenceCycleDirectoryNote": "2024-03-31 (EOL)",
+      "latestCycle": "10.1",
+      "latestPatch": "10.1.34",
+      "latestCycleEolDate": "2028-09-30",
+      "directoryLatestLabel": "10.1 / 11.0",
+      "recommendedUpgradeTarget": "Apache Tomcat 10.1 (10.1.34) or 9.0 (9.0.98)",
+      "cisaKevTargeted": true,
+      "knownRansomwareKev": false,
+      "cisaKevBaselineCount": 1,
+      "cisaKevBaselineCves": [
+        "CVE-2020-1938"
+      ],
+      "complianceFrameworks": [
+        "SOC 2 CC7.1",
+        "ISO 27001 A.8.8",
+        "CIS v8 2.2"
+      ],
+      "officialLifecycleUrl": "https://tomcat.apache.org/whichversion.html",
+      "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=tomcat@8.5#checker",
+      "latestCycleAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=tomcat@10.1#checker",
+      "trackedCyclesCount": 5,
+      "cycles": [
+        {
+          "cycle": "8.5",
+          "releaseDate": "2016-06-14",
+          "supportEndDate": "2024-03-31",
+          "eolDate": "2024-03-31",
+          "latestPatch": "8.5.100",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [
+            "CVE-2020-1938"
+          ],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=tomcat@8.5#checker"
+        },
+        {
+          "cycle": "9.0",
+          "releaseDate": "2018-01-18",
+          "supportEndDate": "2027-03-31",
+          "eolDate": "2027-03-31",
+          "latestPatch": "9.0.98",
+          "lts": false,
+          "status": "APPROACHING_EOL_180D",
+          "cisaKevCves": [
+            "CVE-2020-1938"
+          ],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=tomcat@9.0#checker"
+        },
+        {
+          "cycle": "10.0",
+          "releaseDate": "2021-01-26",
+          "supportEndDate": "2022-10-31",
+          "eolDate": "2022-10-31",
+          "latestPatch": "10.0.27",
+          "lts": false,
+          "status": "EOL",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=tomcat@10.0#checker"
+        },
+        {
+          "cycle": "10.1",
+          "releaseDate": "2022-09-23",
+          "supportEndDate": "2028-09-30",
+          "eolDate": "2028-09-30",
+          "latestPatch": "10.1.34",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=tomcat@10.1#checker"
+        },
+        {
+          "cycle": "11.0",
+          "releaseDate": "2024-10-09",
+          "supportEndDate": "2029-10-31",
+          "eolDate": "2029-10-31",
+          "latestPatch": "11.0.2",
+          "lts": false,
+          "status": "SUPPORTED",
+          "cisaKevCves": [],
+          "knownRansomwareKev": false,
+          "liveAuditUrl": "https://tlprojectlab.xyz/lifecyclebeacon/?stack=tomcat@11.0#checker"
+        }
+      ]
+    }
+  ],
+  "cisaKevBaseline": [
+    {
+      "cveID": "CVE-2024-21762",
+      "vendorProject": "Fortinet",
+      "product": "FortiOS",
+      "productSlugs": [
+        "fortios"
+      ],
+      "vulnerabilityName": "Fortinet FortiOS Out-of-Bounds Write Vulnerability",
+      "dateAdded": "2024-02-09",
+      "dueDate": "2024-02-16",
+      "knownRansomwareCampaignUse": "Known",
+      "shortDescription": "Unauthenticated SSL VPN out-of-bounds write allowing remote code execution.",
+      "affectedCycles": [
+        "6.4",
+        "7.0",
+        "7.2",
+        "7.4"
+      ],
+      "fixedInPatchByCycle": {
+        "7.0": "7.0.14",
+        "7.2": "7.2.7",
+        "7.4": "7.4.3"
+      }
+    },
+    {
+      "cveID": "CVE-2023-27997",
+      "vendorProject": "Fortinet",
+      "product": "FortiOS",
+      "productSlugs": [
+        "fortios"
+      ],
+      "vulnerabilityName": "Fortinet FortiOS and FortiProxy Heap-Based Buffer Overflow Vulnerability",
+      "dateAdded": "2023-06-13",
+      "dueDate": "2023-07-04",
+      "knownRansomwareCampaignUse": "Known",
+      "shortDescription": "Heap-based buffer overflow in SSL-VPN pre-authentication.",
+      "affectedCycles": [
+        "6.4",
+        "7.0",
+        "7.2"
+      ],
+      "fixedInPatchByCycle": {
+        "7.0": "7.0.12",
+        "7.2": "7.2.5"
+      }
+    },
+    {
+      "cveID": "CVE-2022-40684",
+      "vendorProject": "Fortinet",
+      "product": "FortiOS",
+      "productSlugs": [
+        "fortios"
+      ],
+      "vulnerabilityName": "Fortinet FortiOS, FortiProxy, and FortiSwitchManager Authentication Bypass Vulnerability",
+      "dateAdded": "2022-10-11",
+      "dueDate": "2022-11-01",
+      "knownRansomwareCampaignUse": "Known",
+      "shortDescription": "Administrative interface authentication bypass exploited by ransomware operators.",
+      "affectedCycles": [
+        "7.0",
+        "7.2"
+      ],
+      "fixedInPatchByCycle": {
+        "7.0": "7.0.7",
+        "7.2": "7.2.2"
+      }
+    },
+    {
+      "cveID": "CVE-2024-3400",
+      "vendorProject": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "productSlugs": [
+        "pan-os"
+      ],
+      "vulnerabilityName": "Palo Alto Networks PAN-OS Command Injection Vulnerability",
+      "dateAdded": "2024-04-12",
+      "dueDate": "2024-04-19",
+      "knownRansomwareCampaignUse": "Known",
+      "shortDescription": "GlobalProtect command injection allowing unauthenticated root RCE.",
+      "affectedCycles": [
+        "10.2",
+        "11.0",
+        "11.1"
+      ],
+      "fixedInPatchByCycle": {
+        "10.2": "10.2.9",
+        "11.0": "11.0.4",
+        "11.1": "11.1.2"
+      }
+    },
+    {
+      "cveID": "CVE-2024-0012",
+      "vendorProject": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "productSlugs": [
+        "pan-os"
+      ],
+      "vulnerabilityName": "Palo Alto Networks PAN-OS Management Web Interface Authentication Bypass",
+      "dateAdded": "2024-11-18",
+      "dueDate": "2024-12-09",
+      "knownRansomwareCampaignUse": "Known",
+      "shortDescription": "Management interface authentication bypass chained for root privilege escalation.",
+      "affectedCycles": [
+        "10.1",
+        "10.2",
+        "11.0",
+        "11.1",
+        "11.2"
+      ],
+      "fixedInPatchByCycle": {
+        "10.2": "10.2.12",
+        "11.1": "11.1.5",
+        "11.2": "11.2.4"
+      }
+    },
+    {
+      "cveID": "CVE-2024-37085",
+      "vendorProject": "VMware",
+      "product": "ESXi",
+      "productSlugs": [
+        "esxi"
+      ],
+      "vulnerabilityName": "VMware ESXi Authentication Bypass Vulnerability",
+      "dateAdded": "2024-07-30",
+      "dueDate": "2024-08-20",
+      "knownRansomwareCampaignUse": "Known",
+      "shortDescription": "Active Directory group authentication bypass actively exploited in ESXi ransomware incidents.",
+      "affectedCycles": [
+        "7.0",
+        "8.0"
+      ],
+      "fixedInPatchByCycle": {
+        "8.0": "8.0.3"
+      }
+    },
+    {
+      "cveID": "CVE-2021-21974",
+      "vendorProject": "VMware",
+      "product": "ESXi",
+      "productSlugs": [
+        "esxi"
+      ],
+      "vulnerabilityName": "VMware ESXi OpenSLP Heap-Overflow Vulnerability",
+      "dateAdded": "2021-11-03",
+      "dueDate": "2021-11-17",
+      "knownRansomwareCampaignUse": "Known",
+      "shortDescription": "OpenSLP heap overflow exploited by ESXiArgs ransomware campaigns.",
+      "affectedCycles": [
+        "6.5",
+        "6.7",
+        "7.0"
+      ],
+      "fixedInPatchByCycle": {
+        "7.0": "7.0.2"
+      }
+    },
+    {
+      "cveID": "CVE-2020-1472",
+      "vendorProject": "Microsoft",
+      "product": "Windows Server",
+      "productSlugs": [
+        "windows-server"
+      ],
+      "vulnerabilityName": "Microsoft Netlogon Elevation of Privilege Vulnerability (Zerologon)",
+      "dateAdded": "2021-11-03",
+      "dueDate": "2021-11-17",
+      "knownRansomwareCampaignUse": "Known",
+      "shortDescription": "Netlogon cryptographic flaw allowing domain controller takeover.",
+      "affectedCycles": [
+        "2012",
+        "2012-r2",
+        "2016",
+        "2019"
+      ],
+      "fixedInPatchByCycle": {}
+    },
+    {
+      "cveID": "CVE-2024-1086",
+      "vendorProject": "Linux",
+      "product": "Kernel (Ubuntu / Debian / RHEL)",
+      "productSlugs": [
+        "ubuntu",
+        "debian",
+        "rhel"
+      ],
+      "vulnerabilityName": "Linux Kernel Use-After-Free Vulnerability in netfilter nf_tables",
+      "dateAdded": "2024-05-30",
+      "dueDate": "2024-06-20",
+      "knownRansomwareCampaignUse": "Known",
+      "shortDescription": "Local privilege escalation in nf_tables exploited in ransomware post-exploitation.",
+      "affectedCycles": [
+        "18.04",
+        "20.04",
+        "9",
+        "10",
+        "11",
+        "7"
+      ],
+      "fixedInPatchByCycle": {
+        "12": "12.6",
+        "22.04": "22.04.5"
+      }
+    },
+    {
+      "cveID": "CVE-2019-9193",
+      "vendorProject": "PostgreSQL",
+      "product": "PostgreSQL",
+      "productSlugs": [
+        "postgresql"
+      ],
+      "vulnerabilityName": "PostgreSQL COPY TO/FROM PROGRAM Command Execution Exposure",
+      "dateAdded": "2022-03-25",
+      "dueDate": "2022-04-15",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Superuser COPY PROGRAM execution abused across legacy unhardened PostgreSQL deployments.",
+      "affectedCycles": [
+        "9.6",
+        "10",
+        "11"
+      ],
+      "fixedInPatchByCycle": {}
+    },
+    {
+      "cveID": "CVE-2021-41773",
+      "vendorProject": "Apache",
+      "product": "HTTP Server",
+      "productSlugs": [
+        "apache"
+      ],
+      "vulnerabilityName": "Apache HTTP Server Path Traversal and Remote Code Execution Vulnerability",
+      "dateAdded": "2021-11-03",
+      "dueDate": "2021-11-17",
+      "knownRansomwareCampaignUse": "Known",
+      "shortDescription": "Path traversal and file disclosure in unpatched Apache HTTP Server.",
+      "affectedCycles": [
+        "2.2",
+        "2.4"
+      ],
+      "fixedInPatchByCycle": {
+        "2.4": "2.4.51"
+      }
+    },
+    {
+      "cveID": "CVE-2020-1938",
+      "vendorProject": "Apache",
+      "product": "Tomcat",
+      "productSlugs": [
+        "tomcat"
+      ],
+      "vulnerabilityName": "Apache Tomcat AJP File Read/Inclusion Vulnerability (Ghostcat)",
+      "dateAdded": "2022-03-03",
+      "dueDate": "2022-03-24",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "AJP connector file read and inclusion vulnerability on legacy Tomcat cycles.",
+      "affectedCycles": [
+        "8.5",
+        "9.0"
+      ],
+      "fixedInPatchByCycle": {
+        "8.5": "8.5.51",
+        "9.0": "9.0.31"
+      }
+    },
+    {
+      "cveID": "CVE-2023-7028",
+      "vendorProject": "GitLab",
+      "product": "GitLab",
+      "productSlugs": [
+        "gitlab"
+      ],
+      "vulnerabilityName": "GitLab Community and Enterprise Editions Account Takeover Vulnerability",
+      "dateAdded": "2024-05-01",
+      "dueDate": "2024-05-22",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Password reset email delivery to unverified address enabling account takeover.",
+      "affectedCycles": [
+        "16.0",
+        "16.11"
+      ],
+      "fixedInPatchByCycle": {
+        "16.11": "16.11.1"
+      }
+    },
+    {
+      "cveID": "CVE-2024-23897",
+      "vendorProject": "Jenkins",
+      "product": "Jenkins",
+      "productSlugs": [
+        "jenkins"
+      ],
+      "vulnerabilityName": "Jenkins Command-Line Interface (CLI) Arbitrary File Read Vulnerability",
+      "dateAdded": "2024-08-19",
+      "dueDate": "2024-09-09",
+      "knownRansomwareCampaignUse": "Known",
+      "shortDescription": "args4j CLI parser allows unauthenticated reading of arbitrary controller files.",
+      "affectedCycles": [
+        "2.387",
+        "2.426"
+      ],
+      "fixedInPatchByCycle": {
+        "2.440": "2.440.1"
+      }
+    },
+    {
+      "cveID": "CVE-2021-43798",
+      "vendorProject": "Grafana",
+      "product": "Grafana",
+      "productSlugs": [
+        "grafana"
+      ],
+      "vulnerabilityName": "Grafana Directory Traversal Vulnerability",
+      "dateAdded": "2022-01-18",
+      "dueDate": "2022-02-01",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Plugin assets directory traversal allowing arbitrary file disclosure.",
+      "affectedCycles": [
+        "8.5"
+      ],
+      "fixedInPatchByCycle": {
+        "8.5": "8.5.1"
+      }
+    },
+    {
+      "cveID": "CVE-2024-4577",
+      "vendorProject": "PHP",
+      "product": "PHP",
+      "productSlugs": [
+        "php"
+      ],
+      "vulnerabilityName": "PHP CGI Argument Injection Vulnerability",
+      "dateAdded": "2024-06-12",
+      "dueDate": "2024-07-03",
+      "knownRansomwareCampaignUse": "Known",
+      "shortDescription": "PHP-CGI argument injection exploited by TellYouThePass ransomware.",
+      "affectedCycles": [
+        "7.4",
+        "8.0",
+        "8.1",
+        "8.2",
+        "8.3"
+      ],
+      "fixedInPatchByCycle": {
+        "8.1": "8.1.29",
+        "8.2": "8.2.20",
+        "8.3": "8.3.8"
+      }
+    },
+    {
+      "cveID": "CVE-2022-0543",
+      "vendorProject": "Debian",
+      "product": "Redis",
+      "productSlugs": [
+        "redis"
+      ],
+      "vulnerabilityName": "Debian-Specific Redis Lua Sandbox Escape Vulnerability",
+      "dateAdded": "2022-03-28",
+      "dueDate": "2022-04-18",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Lua sandbox escape enabling remote code execution on legacy Redis deployments.",
+      "affectedCycles": [
+        "5.0",
+        "6.0"
+      ],
+      "fixedInPatchByCycle": {}
+    },
+    {
+      "cveID": "CVE-2024-21626",
+      "vendorProject": "LinuxFoundation",
+      "product": "runc (Docker Engine)",
+      "productSlugs": [
+        "docker-engine"
+      ],
+      "vulnerabilityName": "runc Process.cwd File Descriptor Leak Container Escape Vulnerability",
+      "dateAdded": "2024-02-09",
+      "dueDate": "2024-03-01",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Container breakout via leaked internal file descriptor in older Docker/runc builds.",
+      "affectedCycles": [
+        "20.10",
+        "23.0",
+        "24.0"
+      ],
+      "fixedInPatchByCycle": {
+        "24.0": "24.0.9"
+      }
+    },
+    {
+      "cveID": "CVE-2023-25194",
+      "vendorProject": "Apache",
+      "product": "Kafka",
+      "productSlugs": [
+        "kafka"
+      ],
+      "vulnerabilityName": "Apache Kafka Connect Deserialization of Untrusted Data Vulnerability",
+      "dateAdded": "2023-06-16",
+      "dueDate": "2023-07-07",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "JNDI injection via SASL JAAS JndiLoginModule in Kafka Connect.",
+      "affectedCycles": [
+        "2.8",
+        "3.4"
+      ],
+      "fixedInPatchByCycle": {
+        "3.4": "3.4.0"
+      }
+    }
+  ]
+}
